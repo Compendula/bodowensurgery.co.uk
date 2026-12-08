@@ -218,3 +218,6 @@ table.bw-table small { display: block; color: #777; }
 .bw-audio-links a i { margin-right: 6px; }
 .bw-audio-links span, .bw-audio-note { color: #666; font-size: 14px; }
 .bw-audio-note { margin-bottom: 0; }
+
+/* Keep jump-link targets clear of the sticky menu */
+.bw-section [id] { scroll-margin-top: 170px; }
