@@ -1,0 +1,191 @@
+/* =====================================
+   Bodowen Surgery – site additions
+   Loaded after style.css on every page.
+======================================== */
+
+/* Menu: fit seven items on one line */
+.header .nav li { margin-right: 4px; }
+.header .nav li a { padding: 25px 10px; }
+.header .logo img { max-height: 60px; width: auto; }
+
+/* Page title banner (inner pages) */
+.bw-page-title {
+	background: #1A76D1;
+	padding: 45px 0 40px;
+	color: #fff;
+}
+.bw-page-title h1 {
+	color: #fff;
+	font-size: 32px;
+	font-weight: 600;
+	margin: 0;
+}
+.bw-page-title p {
+	color: #fff;
+	margin: 8px 0 0;
+	font-size: 15px;
+	opacity: .9;
+}
+
+/* General sections */
+.bw-section { padding: 60px 0; }
+.bw-section.alt { background: #F6F9FD; }
+.bw-section h2 {
+	font-size: 26px;
+	font-weight: 600;
+	color: #2C2D3F;
+	margin-bottom: 18px;
+	padding-bottom: 12px;
+	position: relative;
+}
+.bw-section h2:before {
+	content: "";
+	position: absolute;
+	left: 0; bottom: 0;
+	height: 3px; width: 50px;
+	background: #1A76D1;
+}
+.bw-section h3 {
+	font-size: 19px;
+	font-weight: 600;
+	color: #2C2D3F;
+	margin: 28px 0 10px;
+}
+.bw-section p, .bw-section li {
+	font-size: 15px;
+	line-height: 1.7;
+	color: #555;
+}
+.bw-section p { margin-bottom: 12px; }
+.bw-section ul.bw-list { padding-left: 20px; margin-bottom: 15px; }
+.bw-section ul.bw-list li { list-style: disc; margin-bottom: 6px; }
+.bw-section a { color: #1A76D1; }
+.bw-section a:hover { text-decoration: underline; }
+
+/* Jump links */
+.bw-jump {
+	background: #fff;
+	border: 1px solid #e3eaf3;
+	border-radius: 6px;
+	padding: 20px 24px;
+	margin-bottom: 30px;
+}
+.bw-jump strong { display: block; color: #2C2D3F; margin-bottom: 8px; }
+.bw-jump a {
+	display: inline-block;
+	margin: 0 16px 6px 0;
+	color: #1A76D1;
+	font-size: 14px;
+}
+
+/* Cards */
+.bw-card {
+	background: #fff;
+	border: 1px solid #e3eaf3;
+	border-radius: 6px;
+	padding: 24px;
+	margin-bottom: 30px;
+	height: calc(100% - 30px);
+}
+.bw-card h3 { margin-top: 0; }
+.bw-card .bw-role { color: #1A76D1; font-weight: 500; font-size: 14px; display: block; }
+.bw-card .bw-qual { color: #777; font-size: 14px; display: block; }
+
+/* Notice boxes */
+.bw-notice {
+	border-left: 5px solid #1A76D1;
+	background: #EEF5FC;
+	padding: 18px 22px;
+	border-radius: 4px;
+	margin-bottom: 20px;
+}
+.bw-notice.urgent { border-color: #C62828; background: #FDECEC; }
+.bw-notice h3 { margin-top: 0 !important; }
+.bw-notice p:last-child { margin-bottom: 0; }
+
+/* Tables */
+.bw-table-wrap { overflow-x: auto; margin-bottom: 25px; }
+table.bw-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 14px;
+	min-width: 640px;
+}
+table.bw-table th {
+	background: #1A76D1;
+	color: #fff;
+	font-weight: 500;
+	padding: 10px 8px;
+	text-align: center;
+	border: 1px solid #1A76D1;
+}
+table.bw-table td {
+	border: 1px solid #e3eaf3;
+	padding: 9px 8px;
+	text-align: center;
+	color: #444;
+	vertical-align: middle;
+}
+table.bw-table td.name { text-align: left; font-weight: 600; color: #2C2D3F; }
+table.bw-table td.session { color: #1A76D1; font-weight: 500; }
+table.bw-table tr:nth-child(even) td { background: #FAFCFE; }
+table.bw-table small { display: block; color: #777; }
+
+/* Two-column place lists */
+.bw-columns { columns: 3 180px; column-gap: 30px; padding-left: 20px; }
+.bw-columns li { list-style: disc; break-inside: avoid; }
+
+/* Home page welcome */
+.bw-sketch { width: 100%; height: auto; border-radius: 6px; }
+
+/* Contact page */
+.bw-map iframe { width: 100%; height: 420px; border: 0; border-radius: 6px; }
+.contact-us .single-info { height: calc(100% - 30px); min-height: 150px; margin-bottom: 30px; padding: 35px 25px 30px 30px; }
+.contact-us .single-info .content { margin-left: 60px; }
+.contact-us .single-info .content p { font-size: 13px; }
+.contact-us .single-info .content p a { color: #fff; text-decoration: underline; }
+
+/* Opening hours list in home box */
+.schedule .single-schedule .time-sidual li small { display: block; opacity: .9; }
+
+/* Footer */
+.footer .footer-top { padding: 50px 0 30px; }
+.footer .single-footer { margin-bottom: 20px; }
+.footer .single-footer h2 { margin-bottom: 20px; }
+.footer .single-footer p, .footer .single-footer li { color: #fff; }
+.footer .single-footer a { color: #fff; text-decoration: underline; }
+.footer .copyright .copyright-content p { margin: 0; font-size: 13px; }
+
+/* Keep "Learn more" links on their own line */
+.schedule .single-schedule h4 { display: block; }
+
+/* Phone hint above wide timetables */
+.bw-swipe { display: none; font-size: 13px; color: #777; margin-bottom: 8px; }
+@media (max-width: 767px) { .bw-swipe { display: block; } }
+
+/* Close the gap below the home page boxes */
+.schedule + .bw-section { padding-top: 0; }
+@media (min-width: 992px) { .schedule + .bw-section { margin-top: -90px; } }
+
+/* Slider: keep text readable over the building photo */
+.slider .single-slider { position: relative; }
+.slider .single-slider:before {
+	content: "";
+	position: absolute; left: 0; top: 0; right: 0; bottom: 0;
+	background: linear-gradient(90deg, rgba(10,30,60,.75) 0%, rgba(10,30,60,.45) 45%, rgba(10,30,60,0) 75%);
+}
+.slider .single-slider .container { position: relative; z-index: 1; }
+.slider .single-slider h1, .slider .single-slider h1 span { color: #fff; text-shadow: 0 2px 8px rgba(0,0,0,.35); }
+.slider .single-slider p { font-size: 16px; text-shadow: 0 1px 4px rgba(0,0,0,.4); }
+@media (max-width: 767px) {
+	.slider .single-slider:before { background: rgba(10,30,60,.55); }
+}
+
+/* Smaller laptops: keep the menu on one line */
+@media (min-width: 992px) and (max-width: 1199px) {
+	.header .nav li { margin-right: 0; }
+	.header .nav li a { padding: 25px 7px; font-size: 13px; }
+	.header .logo img { max-height: 48px; }
+}
+
+.bw-columns { margin-bottom: 18px; }

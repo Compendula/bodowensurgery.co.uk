@@ -267,7 +267,7 @@ Version:	1.1
 			Wow JS
 		==================*/		
 		var window_width = $(window).width();   
-			if(window_width > 767){
+			if(window_width > 767 && typeof WOW !== 'undefined'){
             new WOW().init();
 		}
 	
@@ -303,6 +303,7 @@ Version:	1.1
 		/*====================
 			Google Maps JS
 		======================*/
+		if (typeof GMaps !== 'undefined' && $('#map').length) {
 		var map = new GMaps({
 				el: '#map',
 				lat: 23.011245,
@@ -318,6 +319,7 @@ Version:	1.1
 			}
 		
 		});
+		}
 	});
 	
 	/*====================
