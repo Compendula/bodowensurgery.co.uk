@@ -221,3 +221,23 @@ table.bw-table small { display: block; color: #777; }
 
 /* Keep jump-link targets clear of the sticky menu */
 .bw-section [id] { scroll-margin-top: 170px; }
+
+/* New logo: keep it in proportion and clear of the mobile menu button */
+.header .logo img { height: auto; }
+@media (max-width: 991px) {
+	.header .logo img { max-height: none; max-width: 230px; height: auto; width: 100%; }
+}
+@media (max-width: 400px) {
+	.header .logo img { max-width: 200px; }
+}
+
+/* Tablets (768–991px): logo on its own row, menu centred underneath on one line */
+@media (min-width: 768px) and (max-width: 991px) {
+	.header .inner .row > [class*="col-md-"] { flex: 0 0 100%; max-width: 100%; }
+	.header .logo { float: none; text-align: center; margin: 14px 0 0; }
+	.header .logo img { max-width: 260px; }
+	.header .main-menu .nav { justify-content: center; display: flex; flex-wrap: nowrap; float: none; }
+	.header .nav li { margin-right: 14px; }
+	.header .nav li a { font-size: 13.5px; padding: 18px 2px; }
+	.header .main-menu { text-align: center; }
+}
