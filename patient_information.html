@@ -59,8 +59,8 @@
 						<div class="col-lg-6 col-md-5 col-12">
 							<ul class="top-link">
 								<li><a href="health-advice.html">Health Advice</a></li>
-								<li><a href="services.html">Services</a></li>
 								<li><a href="patient_information.html">Patient Information</a></li>
+								<li><a href="complaints.html">Complaints</a></li>
 								<li><a href="contact.html">Contact</a></li>
 							</ul>
 						</div>
@@ -113,6 +113,11 @@
 			<div class="container">
 				<h1>Patient Information</h1>
 				<p>Helpful information to support your care at our practice</p>
+				<div id="bw-listen" class="bw-listen" role="region" aria-label="Listen to this page">
+					<button type="button" class="bw-listen-btn" data-act="play" aria-pressed="false"><i class="fa fa-volume-up"></i> Listen to this page</button>
+					<button type="button" class="bw-listen-btn bw-listen-stop" data-act="stop" style="display:none"><i class="fa fa-stop"></i> Stop</button>
+					<span class="bw-listen-status" aria-live="polite"></span>
+				</div>
 			</div>
 		</div>
 
@@ -120,6 +125,7 @@
 			<div class="container">
 				<div class="bw-jump">
 					<strong>On this page</strong>
+					<a href="#audio-leaflet">Audio leaflet</a>
 					<a href="#registering">Registering &amp; practice area</a>
 					<a href="#appointments">Appointments</a>
 					<a href="#home-visits">Home visits</a>
@@ -128,9 +134,21 @@
 					<a href="#out-of-hours">Out of hours</a>
 					<a href="#confidentiality">Confidentiality</a>
 					<a href="#medical-reports">Medical reports</a>
-					<a href="#feedback">Feedback &amp; complaints</a>
+					<a href="#feedback">Feedback</a>
+					<a href="complaints.html">Complaints</a>
 					<a href="#health-board">Health board</a>
 					<a href="health-advice.html">Health advice &amp; fit notes</a>
+				</div>
+
+				<div class="bw-audio" id="audio-leaflet">
+					<h2>Listen to our Practice Leaflet</h2>
+					<p>An audio version of the Bodowen Surgery Practice Leaflet is available to play here or download to listen to later.</p>
+					<audio controls preload="none" aria-label="Audio version of the Bodowen Surgery Practice Leaflet">
+						<source src="audio/Bodowen-Practice-Leaflet-Audio.mp3" type="audio/mpeg">
+						Your browser cannot play this audio. Please use the download link below.
+					</audio>
+					<p class="bw-audio-links"><a href="audio/Bodowen-Practice-Leaflet-Audio.mp3" download><i class="fa fa-download"></i> Download the audio leaflet</a> <span>(MP3, 2.8&nbsp;MB, about 3 minutes)</span></p>
+					<p class="bw-audio-note">If you would like the leaflet in another format, such as large print, please ask at reception.</p>
 				</div>
 
 				<h2 id="registering">Registering with the Practice</h2>
@@ -265,20 +283,7 @@
 				<h3>Violent or abusive patients</h3>
 				<p>Practice staff will try to accommodate patients' requests wherever possible. When a request cannot be met, we will explain why. We will not tolerate violent or verbally abusive behaviour towards medical, nursing or administrative staff, and such patients will be removed from the practice list.</p>
 				<h3>Complaints</h3>
-				<p>If you are dissatisfied with the service provided for any reason, our Practice Manager is the complaints officer. You can make your complaint verbally or in writing, and we will do our best to resolve the problem to your satisfaction.</p>
-				<p>If you feel your complaint needs to be dealt with by an independent body, you can contact the Betsi Cadwaladr University Health Board (BCUHB) Concerns and Complaints Team (PEARS). You can reach them by phone, email or in writing, and you generally have up to 12 months from the date of the incident to raise your concern.</p>
-				<ul class="bw-list">
-					<li>Phone: <a href="tel:03000851234">03000 851234</a> (Monday&ndash;Friday, 9.30am to 4.30pm)</li>
-					<li>Email: <a href="mailto:BCU.PEARS@wales.nhs.uk">BCU.PEARS@wales.nhs.uk</a></li>
-					<li>Online: the PEARS e-form</li>
-					<li>Post: The Complaints Team, Betsi Cadwaladr University Health Board, Ysbyty Gwynedd, Bangor, Gwynedd, LL57 2PW</li>
-				</ul>
-				<p>For day-to-day advice, information or informal resolution of issues while using hospital services, you can contact the <strong>Patient Advice and Liaison Service (PALS)</strong>:</p>
-				<ul class="bw-list">
-					<li>Phone: <a href="tel:03000851234">03000 851234</a></li>
-					<li>Email: <a href="mailto:BCU.PALS@wales.nhs.uk">BCU.PALS@wales.nhs.uk</a></li>
-					<li>In person: PALS officers are based at Ysbyty Gwynedd, Glan Clwyd Hospital and Wrexham Maelor Hospital</li>
-				</ul>
+				<p>If you are unhappy with any part of our service, please tell us. Our Practice Manager deals with complaints, which you can make in person, by phone or in writing. Full details of how we handle complaints, and where to get free independent help, are on our <a href="complaints.html">Complaints page</a>.</p>
 
 				<h2 id="health-board" style="margin-top:40px">Betsi Cadwaladr University Health Board</h2>
 				<p>The practice is contracted for General Medical Services by Betsi Cadwaladr University Health Board. For information about primary medical services in the area, please contact:</p>
@@ -318,7 +323,7 @@
 								<p>Between 6.30pm and 8.00am on weekdays, and all day at weekends and on bank holidays, call <strong>NHS 111 Wales on 111</strong>.</p>
 								<p>In a life-threatening emergency, always dial <strong>999</strong>.</p>
 								<p>Urgent mental health support: call 111 and press 2.</p>
-								<p><a href="health-advice.html">Health advice and choosing the right service</a></p>
+								<p><a href="health-advice.html">Health advice and choosing the right service</a><br><a href="complaints.html">Comments and complaints</a></p>
 							</div>
 						</div>
 					</div>
@@ -359,5 +364,6 @@
 		<script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/2.0.3/waypoints.min.js"></script>
 		<script src="js/bootstrap.min.js"></script>
 		<script src="js/main.js"></script>
+		<script src="js/bodowen-listen.js"></script>
     </body>
 </html>
