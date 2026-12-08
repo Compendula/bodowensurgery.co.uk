@@ -241,3 +241,7 @@ table.bw-table small { display: block; color: #777; }
 	.header .nav li a { font-size: 13.5px; padding: 18px 2px; }
 	.header .main-menu { text-align: center; }
 }
+
+/* Home page boxes: all three the same height */
+.schedule .row > [class*="col-"] { display: flex; }
+.schedule .single-schedule { width: 100%; }
