@@ -31,7 +31,7 @@
         <link rel="stylesheet" href="style.css">
         <link rel="stylesheet" href="css/responsive.css">
 		<!-- Bodowen additions -->
-		<link rel="stylesheet" href="css/bodowen.css?v=20261211b">
+		<link rel="stylesheet" href="css/bodowen.css?v=20261211d">
     </head>
     <body>
 
@@ -107,6 +107,22 @@
 			<!--/ End Header Inner -->
 		</header>
 		<!-- End Header Area -->
+
+		<!-- Pop-up message (needs OK to close) -->
+		<div class="bw-modal" id="bw-modal" role="dialog" aria-modal="true" aria-labelledby="bw-modal-title" aria-describedby="bw-modal-text" hidden>
+			<div class="bw-modal-box">
+				<div class="bw-modal-icon" aria-hidden="true"><i class="fa fa-exclamation-triangle"></i></div>
+				<h2 id="bw-modal-title">Important information</h2>
+				<div id="bw-modal-text">
+					<h3>Mask wearing policy</h3>
+					<p>Due to seasonal respiratory viruses, we have introduced a mask wearing policy to protect our patients and staff. Masks are available from the reception window.</p>
+					<h3>Flu vaccinations</h3>
+					<p>If you haven&rsquo;t had your influenza vaccination yet, please speak to our reception team, who will make you an appointment.</p>
+				</div>
+				<button type="button" class="bw-modal-ok" id="bw-modal-ok">OK</button>
+			</div>
+		</div>
+		<script src="js/bodowen-popup.js?v=2" defer></script>
 
 		<!-- Notice banner -->
 		<div class="bw-banner" role="region" aria-label="Important notice">

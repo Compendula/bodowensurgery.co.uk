@@ -276,3 +276,17 @@ table.bw-table small { display: block; color: #777; }
 .bw-banner p { margin: 0; padding: 14px 0; color: #4A3B00; font-size: 16px; line-height: 1.5; text-align: center; }
 .bw-banner .fa { color: #B07D00; margin-right: 6px; }
 @media (max-width: 575px) { .bw-banner p { font-size: 15px; text-align: left; } }
+
+/* Home page pop-up message */
+.bw-modal { position: fixed; inset: 0; z-index: 100000; background: rgba(11, 60, 93, .65); display: flex; align-items: center; justify-content: center; padding: 20px; }
+.bw-modal[hidden] { display: none; }
+.bw-modal-box { background: #fff; border-radius: 10px; max-width: 520px; width: 100%; padding: 32px 30px 28px; text-align: center; box-shadow: 0 20px 50px rgba(0,0,0,.3); border-top: 6px solid #E0A100; }
+.bw-modal-icon { width: 64px; height: 64px; margin: 0 auto 14px; border-radius: 50%; background: #FFF4D6; color: #B07D00; font-size: 28px; display: flex; align-items: center; justify-content: center; }
+.bw-modal-box h2 { font-size: 24px; color: #0B3C5D; margin: 0 0 12px; }
+.bw-modal-box p { font-size: 17px; line-height: 1.6; color: #333; margin: 0 0 10px; }
+.bw-modal-ok { margin-top: 14px; min-width: 140px; padding: 12px 30px; font-size: 17px; font-weight: 600; color: #fff; background: #1A76D1; border: 0; border-radius: 30px; cursor: pointer; }
+.bw-modal-ok:hover, .bw-modal-ok:focus { background: #0B3C5D; outline: 3px solid #E0A100; outline-offset: 2px; }
+body.bw-modal-open { overflow: hidden; }
+.bw-modal-box h3 { font-size: 18px; color: #0B3C5D; margin: 16px 0 6px; }
+.bw-modal-box #bw-modal-text h3:first-child { margin-top: 0; }
+.bw-modal-box #bw-modal-text { max-height: 60vh; overflow-y: auto; }
