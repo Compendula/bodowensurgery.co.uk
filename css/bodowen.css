@@ -306,3 +306,6 @@ body.bw-modal-open { overflow: hidden; }
 .bw-key-out { background: #fff; border: 3px solid #C62828; }
 .bw-key-line { border-radius: 2px !important; height: 12px !important; background: rgba(26,118,209,.15); border: 3px solid #0B3C5D; }
 @media (max-width: 575px) { .bw-area-map { height: 420px; } }
+
+/* Loading animation switched off on every page */
+.preloader { display: none !important; }

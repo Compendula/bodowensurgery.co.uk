@@ -4164,3 +4164,6 @@ body{
 /*=========================
 	End Footer CSS
 ===========================*/
+
+/* Loading animation switched off on every page */
+.preloader { display: none !important; }
