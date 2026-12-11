@@ -82,7 +82,7 @@ Version:	1.1
 			loop:true,
 			autoplay:true,
 			smartSpeed: 500,
-			autoplayTimeout:3500,
+			autoplayTimeout:9000,
 			singleItem: true,
 			autoplayHoverPause:true,
 			items:1,

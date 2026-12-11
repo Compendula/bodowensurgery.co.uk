@@ -270,3 +270,9 @@ table.bw-table small { display: block; color: #777; }
 	.header .top-link, .header .top-contact { float: none; text-align: center; }
 	.header .top-link { margin-bottom: 4px; }
 }
+
+/* Home page notice banner (above the slider) */
+.bw-banner { background: #FFF4D6; border-top: 3px solid #E0A100; border-bottom: 1px solid #F0D58A; }
+.bw-banner p { margin: 0; padding: 14px 0; color: #4A3B00; font-size: 16px; line-height: 1.5; text-align: center; }
+.bw-banner .fa { color: #B07D00; margin-right: 6px; }
+@media (max-width: 575px) { .bw-banner p { font-size: 15px; text-align: left; } }
