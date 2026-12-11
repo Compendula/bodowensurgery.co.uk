@@ -260,3 +260,13 @@ table.bw-table small { display: block; color: #777; }
 .bw-section .bw-stats-source { font-size: 13px; color: #666; }
 @media (max-width: 991px) { .bw-stats { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 575px) { .bw-stats { grid-template-columns: 1fr; gap: 14px; } .bw-section .bw-stat .bw-stat-num { font-size: 30px; } }
+
+/* Cymraeg (translate to Welsh) button in the top bar */
+.header .top-link li.bw-cy a { display: inline-block; background: #1A76D1; color: #fff; border-radius: 30px; padding: 2px 12px; font-weight: 600; line-height: 1.6; }
+.header .top-link li.bw-cy a:hover, .header .top-link li.bw-cy a:focus { background: #0B3C5D; color: #fff; }
+/* Tablets: top bar links on one line, contact details centred underneath */
+@media (min-width: 768px) and (max-width: 991px) {
+	.header .topbar .row > [class*="col-md-"] { flex: 0 0 100%; max-width: 100%; }
+	.header .top-link, .header .top-contact { float: none; text-align: center; }
+	.header .top-link { margin-bottom: 4px; }
+}
