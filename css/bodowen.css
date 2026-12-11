@@ -290,3 +290,19 @@ body.bw-modal-open { overflow: hidden; }
 .bw-modal-box h3 { font-size: 18px; color: #0B3C5D; margin: 16px 0 6px; }
 .bw-modal-box #bw-modal-text h3:first-child { margin-top: 0; }
 .bw-modal-box #bw-modal-text { max-height: 60vh; overflow-y: auto; }
+
+
+/* Practice area map */
+.bw-area-map { height: 520px; width: 100%; border: 1px solid #d6e6f6; border-radius: 6px; margin: 10px 0 8px; background: #F4F8FC; z-index: 1; }
+.bw-area-map.bw-area-map-fallback { height: auto; }
+.bw-map-label { background: rgba(255,255,255,.9); border: 0; box-shadow: none; padding: 0 4px; font-size: 12px; font-weight: 600; color: #0B3C5D; }
+.bw-map-label::before { display: none; }
+.bw-map-label-out { color: #C62828; }
+.bw-map-label-surgery { font-size: 13px; background: #0B3C5D; color: #fff; }
+.bw-map-labels-off .bw-map-label:not(.bw-map-label-surgery) { display: none; }
+.bw-map-key { display: flex; flex-wrap: wrap; gap: 18px; font-size: 14px; margin-bottom: 20px; color: #333; }
+.bw-map-key i { display: inline-block; width: 14px; height: 14px; border-radius: 50%; vertical-align: -2px; margin-right: 6px; }
+.bw-key-in { background: #1A76D1; border: 2px solid #fff; box-shadow: 0 0 0 1px #1A76D1; }
+.bw-key-out { background: #fff; border: 3px solid #C62828; }
+.bw-key-line { border-radius: 2px !important; height: 12px !important; background: rgba(26,118,209,.15); border: 3px solid #0B3C5D; }
+@media (max-width: 575px) { .bw-area-map { height: 420px; } }

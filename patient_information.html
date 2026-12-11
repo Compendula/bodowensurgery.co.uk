@@ -31,7 +31,7 @@
         <link rel="stylesheet" href="style.css">
         <link rel="stylesheet" href="css/responsive.css">
 		<!-- Bodowen additions -->
-		<link rel="stylesheet" href="css/bodowen.css?v=20261211d">
+		<link rel="stylesheet" href="css/bodowen.css?v=20261211g">
     </head>
     <body>
 
@@ -156,6 +156,12 @@
 				<h2 id="registering">Registering with the Practice</h2>
 				<p>To register with the practice, please telephone <a href="tel:01352710529">01352 710529</a> or call in at the surgery. You will be advised about the registration process and given the forms to complete.</p>
 				<h3>Practice area</h3>
+				<p>The map shows our practice area. Blue dots are the towns and villages we cover; red circles are nearby places that are <strong>not</strong> in our area. Zoom in to see the names. The boundary is approximate &ndash; if you are not sure whether your address is covered, please call reception on <a href="tel:01352710529">01352 710529</a>.</p>
+				<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+				<div id="bw-area-map" class="bw-area-map" role="region" aria-label="Map of the practice area. The same places are listed below the map."></div>
+				<div class="bw-map-key" aria-hidden="true"><span><i class="bw-key-in"></i> In our practice area</span><span><i class="bw-key-out"></i> Not in our practice area</span><span><i class="bw-key-line"></i> Approximate boundary</span></div>
+				<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
+				<script src="js/bodowen-area-map.js" defer></script>
 				<p>Our practice catchment area (defined from 1 April 2004) includes the following villages and towns:</p>
 				<ul class="bw-columns">
 					<li>Afonwen</li>
