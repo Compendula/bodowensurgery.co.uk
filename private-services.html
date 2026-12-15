@@ -31,7 +31,7 @@
         <link rel="stylesheet" href="style.css">
         <link rel="stylesheet" href="css/responsive.css">
 		<!-- Bodowen additions -->
-		<link rel="stylesheet" href="css/bodowen.css?v=20261214b">
+		<link rel="stylesheet" href="css/bodowen.css?v=20261215">
 		<link rel="stylesheet" href="css/bodowen-christmas.css?v=1">
     </head>
     <body>
@@ -126,15 +126,16 @@
 					<input type="text" id="bw-ref" class="bw-ref" autocomplete="off" maxlength="50" aria-describedby="bw-ref-help bw-ref-error" required>
 					<p class="bw-ref-help" id="bw-ref-help">Letters, numbers and dashes only, for example BOD-1234. Please don&rsquo;t enter your name, date of birth or NHS number.</p>
 					<p class="bw-ref-error" id="bw-ref-error" hidden><i class="fa fa-exclamation-circle" aria-hidden="true"></i> Please enter the reference number from reception, using only letters, numbers and dashes.</p>
-					<button type="button" class="bw-pay" id="bw-pay" disabled><i class="fa fa-lock" aria-hidden="true"></i> Pay securely with Stripe</button>
+					<button type="button" class="bw-pay" id="bw-pay" disabled aria-describedby="bw-pay-hint"><i class="fa fa-lock" aria-hidden="true"></i> Pay securely with Stripe</button>
+					<p class="bw-pay-hint" id="bw-pay-hint">Add a service to your basket to pay.</p>
 					<div class="bw-pay-steps" id="bw-pay-steps" hidden></div>
 					<p class="bw-basket-small">Payments are taken by Stripe. We never see or store your card details. Prices shown here are for guidance; the amount you pay is shown on Stripe&rsquo;s payment page before you confirm.</p>
 					<div id="bw-basket-live" class="bw-live" aria-live="polite"></div>
 				</div>
 			</div>
 		</section>
-		<script src="js/bodowen-services.js?v=1"></script>
-		<script src="js/bodowen-cart.js?v=1" defer></script>
+		<script src="js/bodowen-services.js?v=2"></script>
+		<script src="js/bodowen-cart.js?v=2" defer></script>
 
 		<!-- Footer Area -->
 		<footer id="footer" class="footer">

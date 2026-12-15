@@ -64,7 +64,7 @@
 				'<button type="button" class="bw-remove" data-act="del" data-i="' + i + '" aria-label="Remove ' + esc(s.name) + '"><i class="fa fa-trash-o" aria-hidden="true"></i></button></li>';
 		}).join('');
 		totalBox.textContent = money(total());
-		payBtn.disabled = keys.length === 0;
+		updatePay();
 		steps.hidden = true; steps.innerHTML = '';
 		var c = $('bw-basket-count'); if (c) c.textContent = keys.reduce(function (n, i) { return n + basket[i]; }, 0);
 	}
@@ -84,12 +84,27 @@
 		refErr.hidden = ok; ref.setAttribute('aria-invalid', ok ? 'false' : 'true');
 		return ok ? v : null;
 	}
-	ref.addEventListener('input', function () { if (!refErr.hidden) checkRef(); try { localStorage.setItem('bw-ref', ref.value.trim()); } catch (e) {} });
+	ref.addEventListener('input', function () {
+		if (!refErr.hidden) checkRef();
+		try { localStorage.setItem('bw-ref', ref.value.trim()); } catch (e) {}
+		updatePay();
+	});
+	ref.addEventListener('blur', function () { if (ref.value.trim()) checkRef(); });
+
+	// The Pay button only works once the basket has something in it AND a valid reference number is entered
+	function refValid() { return /^[A-Za-z0-9_-]{1,50}$/.test(ref.value.trim()); }
+	function updatePay() {
+		var hasItems = Object.keys(basket).some(function (i) { return SERVICES[i] && basket[i] > 0; });
+		var ready = hasItems && refValid();
+		payBtn.disabled = !ready;
+		var hint = $('bw-pay-hint');
+		if (hint) hint.textContent = !hasItems ? 'Add a service to your basket to pay.' : (!refValid() ? 'Enter your reference number to pay.' : '');
+	}
 
 	function link(i, r) { var u = SERVICES[i].link; return u + (u.indexOf('?') < 0 ? '?' : '&') + 'client_reference_id=' + encodeURIComponent(r); }
 
 	payBtn.addEventListener('click', function () {
-		var r = checkRef(); if (!r) { ref.focus(); return; }
+		var r = checkRef(); if (!r || payBtn.disabled) { ref.focus(); return; }
 		var keys = Object.keys(basket).filter(function (i) { return SERVICES[i] && basket[i] > 0; });
 		if (keys.length === 1 && basket[keys[0]] === 1) { location.href = link(keys[0], r); return; }
 		// More than one item: one Stripe payment per service

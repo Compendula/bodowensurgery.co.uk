@@ -355,3 +355,5 @@ body.bw-modal-open { overflow: hidden; }
 .bw-section a.bw-btn-link { display: inline-block; background: #1A76D1; color: #fff; padding: 12px 24px; border-radius: 30px; font-weight: 600; }
 .bw-section a.bw-btn-link:hover, .bw-section a.bw-btn-link:focus { background: #0B3C5D; color: #fff; }
 .bw-section a.bw-btn-link .fa { margin-right: 6px; }
+.bw-section .bw-pay-hint { font-size: 14px; color: #555; margin: 8px 0 0; font-weight: 600; }
+.bw-section .bw-pay-hint:empty { display: none; }
