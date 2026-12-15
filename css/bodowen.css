@@ -357,3 +357,8 @@ body.bw-modal-open { overflow: hidden; }
 .bw-section a.bw-btn-link .fa { margin-right: 6px; }
 .bw-section .bw-pay-hint { font-size: 14px; color: #555; margin: 8px 0 0; font-weight: 600; }
 .bw-section .bw-pay-hint:empty { display: none; }
+.bw-section h2.bw-steps-title { font-size: 22px; margin: 26px 0 12px; }
+.bw-steps { padding-left: 22px; margin-bottom: 26px; }
+.bw-steps li { margin-bottom: 10px; font-size: 16px; line-height: 1.6; }
+.bw-ref-example { font-family: monospace; font-size: 1.05em; }
+.bw-ref::placeholder { color: #8A96A3; }

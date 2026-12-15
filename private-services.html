@@ -31,7 +31,7 @@
         <link rel="stylesheet" href="style.css">
         <link rel="stylesheet" href="css/responsive.css">
 		<!-- Bodowen additions -->
-		<link rel="stylesheet" href="css/bodowen.css?v=20261215">
+		<link rel="stylesheet" href="css/bodowen.css?v=20261215b">
 		<link rel="stylesheet" href="css/bodowen-christmas.css?v=1">
     </head>
     <body>
@@ -112,9 +112,18 @@
 		<section class="bw-section">
 			<div class="container">
 				<div class="bw-notice" id="bw-paid" hidden role="status">
-					<p><strong>Thank you &ndash; your payment has been received.</strong> Stripe will email you a receipt. We will contact you when your request is ready.</p>
+					<p><strong>Thank you &ndash; your payment has been received.</strong> Stripe will email you a receipt. We will now start work on your request and contact you when it is ready. If you have any questions, email <a href="mailto:Privatework.W91029@wales.nhs.uk">Privatework.W91029@wales.nhs.uk</a>.</p>
 				</div>
-				<p>Some services are not covered by the NHS (non-GMS work), so the practice charges a fee for them. Please make your request at reception or by calling <a href="tel:01352710529">01352 710529</a> first: reception will give you a <strong>reference number</strong>, which you then use to pay online below or at reception.</p>
+				<p>Some services are not covered by the NHS (non-GMS work), so the practice charges a fee for them.</p>
+				<div class="bw-notice urgent">
+					<p><strong>Before we can start work on your request, you must get a reference number from us and pay the fee.</strong></p>
+				</div>
+				<h2 class="bw-steps-title">How to request private work</h2>
+				<ol class="bw-steps">
+					<li><strong>Email our private work team</strong> at <a href="mailto:Privatework.W91029@wales.nhs.uk">Privatework.W91029@wales.nhs.uk</a> to tell us what you need. We will reply with your <strong>reference number</strong>, for example <strong class="bw-ref-example">026.0001</strong>.</li>
+					<li><strong>Add the service to your basket</strong> below, enter your reference number and pay securely online.</li>
+					<li><strong>We start work on your request</strong> once your payment has been received.</li>
+				</ol>
 				<div class="row bw-services" id="bw-services" aria-label="Private services"></div>
 
 				<div class="bw-basket" aria-labelledby="bw-basket-title">
@@ -122,10 +131,10 @@
 					<p id="bw-basket-empty">Your basket is empty. Choose <strong>Add to basket</strong> on a service above.</p>
 					<ul class="bw-basket-items" id="bw-basket-items"></ul>
 					<p class="bw-basket-total-row">Total: <strong id="bw-basket-total">&pound;0.00</strong></p>
-					<label for="bw-ref" class="bw-ref-label">Your reference number <span>(given to you by reception)</span></label>
-					<input type="text" id="bw-ref" class="bw-ref" autocomplete="off" maxlength="50" aria-describedby="bw-ref-help bw-ref-error" required>
-					<p class="bw-ref-help" id="bw-ref-help">Letters, numbers and dashes only, for example BOD-1234. Please don&rsquo;t enter your name, date of birth or NHS number.</p>
-					<p class="bw-ref-error" id="bw-ref-error" hidden><i class="fa fa-exclamation-circle" aria-hidden="true"></i> Please enter the reference number from reception, using only letters, numbers and dashes.</p>
+					<label for="bw-ref" class="bw-ref-label">Your reference number <span>(from our private work team)</span></label>
+					<input type="text" id="bw-ref" class="bw-ref" autocomplete="off" inputmode="decimal" maxlength="12" placeholder="026.0001" aria-describedby="bw-ref-help bw-ref-error" required>
+					<p class="bw-ref-help" id="bw-ref-help">Enter it exactly as we sent it: three numbers, a full stop, then four numbers, for example <span class="bw-ref-example">026.0001</span>. If you don&rsquo;t have a reference number yet, please email <a href="mailto:Privatework.W91029@wales.nhs.uk">Privatework.W91029@wales.nhs.uk</a>.</p>
+					<p class="bw-ref-error" id="bw-ref-error" hidden><i class="fa fa-exclamation-circle" aria-hidden="true"></i> <span id="bw-ref-error-text">This is not a valid reference number.</span></p>
 					<button type="button" class="bw-pay" id="bw-pay" disabled aria-describedby="bw-pay-hint"><i class="fa fa-lock" aria-hidden="true"></i> Pay securely with Stripe</button>
 					<p class="bw-pay-hint" id="bw-pay-hint">Add a service to your basket to pay.</p>
 					<div class="bw-pay-steps" id="bw-pay-steps" hidden></div>
@@ -135,7 +144,7 @@
 			</div>
 		</section>
 		<script src="js/bodowen-services.js?v=2"></script>
-		<script src="js/bodowen-cart.js?v=2" defer></script>
+		<script src="js/bodowen-cart.js?v=3" defer></script>
 
 		<!-- Footer Area -->
 		<footer id="footer" class="footer">

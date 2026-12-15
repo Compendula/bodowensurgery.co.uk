@@ -11,7 +11,7 @@
                    charges whatever price is set on the payment link)
      link        – the Stripe Payment Link for this service,
                    e.g. "https://buy.stripe.com/abc123..."
-                   Leave as "" and the service shows "Pay at reception".
+                   Leave as "" and the service shows "Not yet available to pay online".
 
    To add a service, copy one block { ... }, paste it below, and change it.
    To remove a service, delete its block.

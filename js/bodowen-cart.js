@@ -38,7 +38,7 @@
 			'<div class="bw-service-side"><span class="bw-service-price">' + money(s.price) + '</span>' +
 			(online
 				? '<button type="button" class="bw-add" data-i="' + i + '" aria-label="Add ' + esc(s.name) + ' to basket"><i class="fa fa-cart-plus" aria-hidden="true"></i> Add to basket</button>'
-				: '<span class="bw-service-offline">Pay at reception</span>') +
+				: '<span class="bw-service-offline">Not yet available to pay online</span>') +
 			'</div></div></div>';
 	}).join('');
 
@@ -78,10 +78,23 @@
 		save(); render(); say('Basket updated. Total ' + money(total()) + '.');
 	});
 
-	// Reference number: letters, numbers, dashes and underscores only (Stripe's rule)
+	// Reference numbers look like 026.0001: the year code, a full stop, then four numbers.
+	// The year code changes on 1 April: 1 Apr 2026 - 31 Mar 2027 is 026, from 1 Apr 2027 it is 027, and so on.
+	function yearCode(d) { d = d || new Date(); var y = d.getMonth() >= 3 ? d.getFullYear() : d.getFullYear() - 1; return ('00' + (y % 1000)).slice(-3); }
+	var CODE = yearCode();
+	document.querySelectorAll('.bw-ref-example').forEach(function (e) { e.textContent = CODE + '.0001'; });
+	ref.setAttribute('placeholder', CODE + '.0001');
+	function refProblem(v) {
+		if (!v) return 'Please enter your reference number.';
+		if (!/^\d{3}\.\d{4}$/.test(v)) return 'The reference number must be three numbers, a full stop, then four numbers, for example ' + CODE + '.0001.';
+		if (v.slice(0, 3) !== CODE) return 'Reference numbers for this year start with ' + CODE + '. Please check the number we sent you, or email Privatework.W91029@wales.nhs.uk.';
+		if (v.slice(4) === '0000') return 'This is not a valid reference number.';
+		return '';
+	}
 	function checkRef() {
-		var v = ref.value.trim(), ok = /^[A-Za-z0-9_-]{1,50}$/.test(v);
+		var v = ref.value.trim(), problem = refProblem(v), ok = !problem;
 		refErr.hidden = ok; ref.setAttribute('aria-invalid', ok ? 'false' : 'true');
+		var et = $('bw-ref-error-text'); if (et && problem) et.textContent = problem;
 		return ok ? v : null;
 	}
 	ref.addEventListener('input', function () {
@@ -92,16 +105,16 @@
 	ref.addEventListener('blur', function () { if (ref.value.trim()) checkRef(); });
 
 	// The Pay button only works once the basket has something in it AND a valid reference number is entered
-	function refValid() { return /^[A-Za-z0-9_-]{1,50}$/.test(ref.value.trim()); }
+	function refValid() { return !refProblem(ref.value.trim()); }
 	function updatePay() {
 		var hasItems = Object.keys(basket).some(function (i) { return SERVICES[i] && basket[i] > 0; });
 		var ready = hasItems && refValid();
 		payBtn.disabled = !ready;
 		var hint = $('bw-pay-hint');
-		if (hint) hint.textContent = !hasItems ? 'Add a service to your basket to pay.' : (!refValid() ? 'Enter your reference number to pay.' : '');
+		if (hint) hint.textContent = !hasItems ? 'Add a service to your basket to pay.' : (!refValid() ? 'Enter a valid reference number (for example ' + CODE + '.0001) to pay.' : '');
 	}
 
-	function link(i, r) { var u = SERVICES[i].link; return u + (u.indexOf('?') < 0 ? '?' : '&') + 'client_reference_id=' + encodeURIComponent(r); }
+	function link(i, r) { var u = SERVICES[i].link; return u + (u.indexOf('?') < 0 ? '?' : '&') + 'client_reference_id=' + encodeURIComponent(r.replace('.', '-')); }
 
 	payBtn.addEventListener('click', function () {
 		var r = checkRef(); if (!r || payBtn.disabled) { ref.focus(); return; }
