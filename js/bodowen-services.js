@@ -19,52 +19,52 @@
    practice's own fees before publishing.
    ===================================================================== */
 window.BODOWEN_SERVICES = [
-	{
+	/*{
 		name: "Private sick note",
 		description: "For absences of 7 days or less, where an employer asks for a doctor's note.",
-		price: 20,
+		price: ,
 		link: ""
-	},
+	},*/
 	{
 		name: "\"To whom it may concern\" letter",
 		description: "A short letter from your doctor confirming a medical fact.",
-		price: 30,
+		price: ,
 		link: ""
 	},
 	{
 		name: "Insurance claim form",
 		description: "Completion of a private insurance or income protection claim form.",
-		price: 50,
+		price: ,
 		link: ""
 	},
 	{
 		name: "Holiday cancellation form",
 		description: "Completion of a travel insurance cancellation claim form.",
-		price: 40,
+		price: ,
 		link: ""
 	},
 	{
 		name: "Fitness to participate certificate",
 		description: "Confirmation that you are fit to take part in a sport or activity.",
-		price: 40,
+		price: ,
 		link: ""
 	},
 	{
 		name: "Pre-employment medical questionnaire",
 		description: "Completion of an employer's health questionnaire.",
-		price: 50,
+		price: ,
 		link: ""
 	},
 	{
 		name: "Firearms licence medical report",
 		description: "Medical report for a firearms or shotgun certificate application.",
-		price: 80,
+		price: ,
 		link: ""
 	},
 	{
 		name: "Driving medical (HGV, PSV or taxi)",
 		description: "Medical examination and completion of the D4 or taxi licence form.",
-		price: 120,
+		price: ,
 		link: ""
 	}
 ];
