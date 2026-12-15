@@ -31,12 +31,14 @@
         <link rel="stylesheet" href="style.css">
         <link rel="stylesheet" href="css/responsive.css">
 		<!-- Bodowen additions -->
-		<link rel="stylesheet" href="css/bodowen.css?v=20261211h">
+		<link rel="stylesheet" href="css/bodowen.css?v=20261214b">
+		<link rel="stylesheet" href="css/bodowen-christmas.css?v=1">
     </head>
     <body>
 
 
 		<!-- Header Area -->
+		<div class="bw-xmas-strip" data-xmas><svg class="bw-holly" viewBox="0 0 48 32" aria-hidden="true" focusable="false"><path d="M24 16c-6-9-15-10-20-6 4 1 5 4 4 7 3-1 6 1 6 4 3-4 7-5 10-5z" fill="#1F7A3A"/><path d="M24 16c6-9 15-10 20-6-4 1-5 4-4 7-3-1-6 1-6 4-3-4-7-5-10-5z" fill="#2E9C4E"/><circle cx="20" cy="19" r="3.6" fill="#D62828"/><circle cx="28" cy="19" r="3.6" fill="#D62828"/><circle cx="24" cy="13.5" r="3.6" fill="#E63946"/></svg><p><strong>Merry Christmas and a Happy New Year</strong> to all our patients from everyone at Bodowen Surgery <span lang="cy">&middot; Nadolig Llawen a Blwyddyn Newydd Dda</span></p><svg class="bw-holly" viewBox="0 0 48 32" aria-hidden="true" focusable="false"><path d="M24 16c-6-9-15-10-20-6 4 1 5 4 4 7 3-1 6 1 6 4 3-4 7-5 10-5z" fill="#1F7A3A"/><path d="M24 16c6-9 15-10 20-6-4 1-5 4-4 7-3-1-6 1-6 4-3-4-7-5-10-5z" fill="#2E9C4E"/><circle cx="20" cy="19" r="3.6" fill="#D62828"/><circle cx="28" cy="19" r="3.6" fill="#D62828"/><circle cx="24" cy="13.5" r="3.6" fill="#E63946"/></svg></div>
 		<header class="header">
 			<!-- Topbar -->
 			<div class="topbar">
@@ -109,6 +111,22 @@
 			</div>
 		</div>
 		<script src="js/bodowen-popup.js?v=2" defer></script>
+
+		<!-- Christmas greeting -->
+		<section class="bw-xmas-card" data-xmas aria-labelledby="bw-xmas-title">
+			<div class="container">
+				<div class="bw-xmas-inner">
+					<div class="bw-xmas-tree" aria-hidden="true">
+						<svg viewBox="0 0 120 150" focusable="false"><polygon points="60,8 66,22 81,22 69,31 73,45 60,37 47,45 51,31 39,22 54,22" fill="#F4C430"/><polygon points="60,30 100,85 80,85 108,125 12,125 40,85 20,85" fill="#1F7A3A"/><rect x="52" y="125" width="16" height="18" fill="#7A4A21"/><circle cx="48" cy="72" r="5" fill="#E63946"/><circle cx="74" cy="80" r="5" fill="#F4C430"/><circle cx="58" cy="100" r="5" fill="#ffffff"/><circle cx="85" cy="108" r="5" fill="#E63946"/><circle cx="36" cy="110" r="5" fill="#F4C430"/></svg>
+					</div>
+					<div>
+						<h2 id="bw-xmas-title">Merry Christmas and a Happy New Year</h2>
+						<p class="bw-xmas-cy" lang="cy">Nadolig Llawen a Blwyddyn Newydd Dda</p>
+						<p>The doctors, nurses and all the staff at Bodowen Surgery wish all our patients a very merry Christmas and a happy, healthy New Year.</p>
+					</div>
+				</div>
+			</div>
+		</section>
 
 		<!-- Notice banner -->
 		<div class="bw-banner" role="region" aria-label="Important notice">
@@ -346,5 +364,6 @@
 		<script src="js/main.js?v=20261211"></script>
 		<script src="js/bodowen-listen.js"></script>
 		<script src="js/bodowen-translate.js"></script>
+		<script src="js/bodowen-christmas.js?v=1"></script>
     </body>
 </html>

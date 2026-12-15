@@ -1,0 +1,30 @@
+/* Bodowen Surgery – Christmas theme (remove by setting CHRISTMAS = False, or delete this file's link) */
+.bw-xmas-strip { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 9px 16px; color: #fff; text-align: center;
+	background: #A4161A; background-image: repeating-linear-gradient(135deg, rgba(255,255,255,.06) 0 12px, transparent 12px 24px); border-bottom: 3px solid #F4C430; }
+.bw-xmas-strip p { margin: 0; font-size: 15px; line-height: 1.4; color: #fff; }
+.bw-xmas-strip strong { color: #FFE9A8; }
+.bw-xmas-strip span { color: #fff; opacity: .95; }
+.bw-holly { width: 38px; height: 26px; flex: 0 0 auto; }
+@media (max-width: 575px) { .bw-xmas-strip p { font-size: 13px; } .bw-holly { width: 28px; } .bw-xmas-strip .bw-holly:last-child { display: none; } }
+
+.bw-xmas-card { padding: 28px 0 8px; background: #fff; }
+.bw-xmas-inner { display: flex; align-items: center; gap: 28px; background: #0F4D2A; color: #fff; border-radius: 12px; padding: 26px 32px; position: relative; overflow: hidden;
+	border: 3px solid #F4C430; box-shadow: 0 6px 20px rgba(15,77,42,.25); }
+.bw-xmas-inner::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .35;
+	background-image: radial-gradient(#fff 1.2px, transparent 1.6px), radial-gradient(#fff 1px, transparent 1.4px);
+	background-size: 46px 46px, 31px 31px; background-position: 0 0, 15px 20px; }
+.bw-xmas-tree { flex: 0 0 110px; position: relative; }
+.bw-xmas-tree svg { width: 110px; height: auto; display: block; }
+.bw-xmas-inner > div:last-child { position: relative; }
+.bw-xmas-card h2 { color: #fff; font-size: 30px; margin: 0 0 4px; }
+.bw-xmas-card h2::after, .bw-xmas-card h2::before { display: none; }
+.bw-xmas-cy { font-size: 20px; font-weight: 600; color: #FFE9A8 !important; margin: 0 0 10px !important; font-style: italic; }
+.bw-xmas-card p { color: #fff; font-size: 16px; margin: 0; }
+@media (max-width: 767px) { .bw-xmas-inner { flex-direction: column; text-align: center; padding: 22px 18px; gap: 14px; } .bw-xmas-card h2 { font-size: 24px; } .bw-xmas-tree { flex-basis: auto; } .bw-xmas-tree svg { width: 80px; margin: 0 auto; } }
+
+/* Falling snow */
+.bw-snow { position: fixed; inset: 0; pointer-events: none; z-index: 9990; }
+.bw-snow-toggle { position: fixed; left: 14px; bottom: 14px; z-index: 9991; background: #0F4D2A; color: #fff; border: 2px solid #F4C430; border-radius: 30px;
+	padding: 7px 14px; font-size: 13px; font-weight: 600; cursor: pointer; box-shadow: 0 3px 10px rgba(0,0,0,.2); }
+.bw-snow-toggle:hover, .bw-snow-toggle:focus { background: #A4161A; }
+@media print { .bw-snow, .bw-snow-toggle { display: none !important; } }
