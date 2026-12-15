@@ -28,7 +28,7 @@ window.BODOWEN_SERVICES = [
 	{
 		name: "Insurance claim form",
 		description: "Completion of a private insurance or income protection claim form.",
-		price: 40,
+		price: 130,
 		link: ""
 	},
 	{
@@ -37,8 +37,24 @@ window.BODOWEN_SERVICES = [
 		price: 40,
 		link: ""
 	},
-	
-	
+	{
+		name: "Medication Travel Abroad Letter",
+		description: "A letter detailing which drugs you have been prescribed.",
+		price: 20,
+		link: ""
+	},
+	{
+		name: "Adoption & Fostering Application",
+		description: "Completion of an Adoption or Fostering application. This fee is per applicant",
+		price: 160,
+		link: ""
+	},
+	{
+		name: "Adoption update form (AH2)",
+		description: "Completion of an AH2 Adoption update form.",
+		price: 40,
+		link: ""
+	},
 	{
 		name: "Firearms licence medical report",
 		description: "Medical report for a firearms or shotgun certificate application.",
@@ -46,9 +62,16 @@ window.BODOWEN_SERVICES = [
 		link: ""
 	},
 	{
-		name: "Driving medical (HGV, PSV or taxi)",
-		description: "Medical examination and completion of the D4 or taxi licence form.",
+		name: "Driving medical (HGV or D4)",
+		description: "Medical examination and completion of HGV or D4 licence form.",
 		price: 120,
 		link: ""
-	}
+	},
+	{
+		name: "Taxi Medical",
+		description: "Medical examination for Taxi Licence application or renewal.",
+		price: 80,
+		link: ""
+	},
+	
 ];
