@@ -23,7 +23,7 @@ window.BODOWEN_SERVICES = [
 		name: "\"To whom it may concern\" letter",
 		description: "A short letter from your doctor confirming a medical fact.",
 		price: 30,
-		link: "https://buy.stripe.com/test_fZuaEY9RhcAtdrf7Km5sA00"
+		link: "https://buy.stripe.com/fZuaEY9RhcAtdrf7Km5sA00"
 	},
 	{
 		name: "Insurance claim form",
