@@ -28,3 +28,25 @@
 	padding: 7px 14px; font-size: 13px; font-weight: 600; cursor: pointer; box-shadow: 0 3px 10px rgba(0,0,0,.2); }
 .bw-snow-toggle:hover, .bw-snow-toggle:focus { background: #A4161A; }
 @media print { .bw-snow, .bw-snow-toggle { display: none !important; } }
+
+/* Link in the strip */
+.bw-xmas-strip a { color: #FFE9A8; text-decoration: underline; font-weight: 700; white-space: nowrap; }
+.bw-xmas-strip a:hover, .bw-xmas-strip a:focus { color: #fff; }
+
+/* Christmas & New Year opening hours */
+.bw-xmas-hours { padding: 30px 0 20px; background: #fff; scroll-margin-top: 140px; }
+.bw-xmas-hours h2 { font-size: 24px; color: #0F4D2A; margin: 0 0 8px; }
+.bw-xmas-hours h2::before, .bw-xmas-hours h2::after { display: none; }
+.bw-xmas-hours p { font-size: 15px; color: #333; margin-bottom: 12px; }
+.bw-xmas-table { width: 100%; border-collapse: collapse; margin: 6px 0 14px; font-size: 15px; border: 2px solid #0F4D2A; }
+.bw-xmas-table thead th { background: #0F4D2A; color: #fff; text-align: left; padding: 10px 12px; font-weight: 600; }
+.bw-xmas-table tbody th, .bw-xmas-table td { padding: 10px 12px; border-top: 1px solid #D5E3DA; vertical-align: top; text-align: left; }
+.bw-xmas-table tbody th { font-weight: 600; color: #0B3C5D; width: 42%; }
+.bw-xmas-table tbody tr:nth-child(even) { background: #F3F8F4; }
+.bw-xmas-table tr.bw-closed td { color: #A4161A; font-weight: 700; letter-spacing: .5px; }
+.bw-xmas-table tr.bw-closed { background: #FCEDEE !important; }
+.bw-xmas-note { background: #FFF4D6; border-left: 4px solid #E0A100; padding: 10px 12px; }
+@media (max-width: 991px) { .bw-xmas-hours .col-lg-6 + .col-lg-6 { margin-top: 24px; } }
+@media (max-width: 575px) { .bw-xmas-table, .bw-xmas-table tbody th, .bw-xmas-table td { font-size: 14px; } .bw-xmas-table tbody th { width: 40%; } }
+.bw-xmas-table td { color: #2B2B2B !important; }
+.bw-xmas-table tr.bw-closed td { color: #A4161A !important; }
