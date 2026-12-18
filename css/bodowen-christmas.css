@@ -50,3 +50,7 @@
 @media (max-width: 575px) { .bw-xmas-table, .bw-xmas-table tbody th, .bw-xmas-table td { font-size: 14px; } .bw-xmas-table tbody th { width: 40%; } }
 .bw-xmas-table td { color: #2B2B2B !important; }
 .bw-xmas-table tr.bw-closed td { color: #A4161A !important; }
+
+/* Sleigh bells on/off button, beside the snow button */
+.bw-bells-toggle { left: auto; right: 14px; bottom: 74px; }
+@media (max-width: 575px) { .bw-bells-toggle { right: 10px; bottom: 70px; } }
