@@ -42,37 +42,4 @@
 	window.addEventListener('resize', size);
 	document.addEventListener('visibilitychange', function () { if (document.hidden) { cancelAnimationFrame(raf); raf = null; } else if (!off && !raf) frame(); });
 	size(); set(off);
-
-	// ---- Sleigh bells: a short jingle (under 3 seconds), once per visit.
-	// Browsers only allow sound after the visitor clicks, taps or presses a key,
-	// so it plays on their first interaction. A "Sound off" button turns it off for good.
-	var SKEY = 'bw-bells-off', PLAYED = 'bw-bells-played';
-	var muted = false; try { muted = localStorage.getItem(SKEY) === '1'; } catch (e) {}
-	var played = false; try { played = sessionStorage.getItem(PLAYED) === '1'; } catch (e) {}
-	var bells = new Audio('audio/sleigh-bells.mp3'); bells.preload = 'auto'; bells.volume = 0.35;
-	var sbtn = document.createElement('button'); sbtn.type = 'button'; sbtn.className = 'bw-snow-toggle bw-bells-toggle';
-	document.body.appendChild(sbtn);
-	function label() {
-		sbtn.innerHTML = muted ? '\uD83D\uDD14 Sound on' : '\uD83D\uDD15 Sound off';
-		sbtn.setAttribute('aria-pressed', muted ? 'true' : 'false');
-		sbtn.setAttribute('aria-label', muted ? 'Turn Christmas sleigh bells on' : 'Turn Christmas sleigh bells off');
-	}
-	function ring() {
-		if (muted) return;
-		try { bells.currentTime = 0; var p = bells.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {}
-	}
-	function first(e) {
-		if (e && e.target && e.target.closest && e.target.closest('.bw-bells-toggle')) return;
-		document.removeEventListener('pointerdown', first, true); document.removeEventListener('keydown', first, true);
-		if (played || muted) return;
-		played = true; try { sessionStorage.setItem(PLAYED, '1'); } catch (er) {}
-		ring();
-	}
-	document.addEventListener('pointerdown', first, true); document.addEventListener('keydown', first, true);
-	sbtn.addEventListener('click', function () {
-		muted = !muted; try { localStorage.setItem(SKEY, muted ? '1' : '0'); } catch (e) {}
-		if (muted) { bells.pause(); } else { ring(); }
-		label();
-	});
-	label();
 })();
