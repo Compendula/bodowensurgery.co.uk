@@ -362,3 +362,9 @@ body.bw-modal-open { overflow: hidden; }
 .bw-steps li { margin-bottom: 10px; font-size: 16px; line-height: 1.6; }
 .bw-ref-example { font-family: monospace; font-size: 1.05em; }
 .bw-ref::placeholder { color: #8A96A3; }
+
+/* Phone problems notice (every page) */
+.bw-phone-strip { background: #FFD43B; border-bottom: 2px solid #1A1A1A; }
+.bw-phone-strip p { margin: 0; padding: 10px 0; color: #1A1A1A; font-size: 17px; line-height: 1.45; text-align: center; }
+.bw-phone-strip a { color: #1A1A1A; text-decoration: underline; white-space: nowrap; }
+.bw-phone-strip .fa { margin-right: 6px; }
