@@ -3,7 +3,7 @@
    To show it on every page load instead, set ONCE_PER_VISIT to false. */
 (function () {
 	var ONCE_PER_VISIT = true;
-	var KEY = 'bw-popup-mask-flu-2026';          // change this text to make a new message show again
+	var KEY = 'bw-popup-phone-2026-12-21';          // change this text to make a new message show again
 	var modal = document.getElementById('bw-modal');
 	var ok = document.getElementById('bw-modal-ok');
 	if (!modal || !ok) return;
