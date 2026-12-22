@@ -434,7 +434,7 @@ body.bw-modal-open { overflow: hidden; }
 .bw-nb-tile-title { font-size: 21px; font-weight: 700; line-height: 1.25; text-transform: uppercase; letter-spacing: .04em; color: #1a1a1a; }
 .bw-nb-tile-date { margin-top: 8px; font-style: italic; font-size: 15px; color: #555; }
 .bw-nb-tile-open { margin-top: auto; padding-top: 18px; font-family: 'Poppins', Arial, sans-serif; font-size: 14px; font-weight: 600; color: #1a76d1; }
-.bw-nb-dialog { position: fixed; inset: 0; margin: auto; height: fit-content; border: 0; padding: 0; background: transparent; color: inherit; width: min(640px, 92vw); max-width: none; max-height: 92vh; overflow: visible; }
+.bw-nb-dialog { position: fixed; inset: 0; margin: auto; height: fit-content; border: 0; padding: 0; background: transparent; color: inherit; width: min(760px, 94vw); max-width: none; max-height: 92vh; overflow: visible; }
 .bw-nb-dialog:not([open]) { display: none !important; }
 .bw-nb-dialog[open] { display: block; animation: bw-nb-in .22s ease-out; }
 .bw-nb-dialog::backdrop { background: rgba(20, 24, 33, .72); }
@@ -449,3 +449,4 @@ html.bw-nb-lock { overflow: hidden; }
 @keyframes bw-nb-in { from { opacity: 0; transform: translateY(14px) scale(.97); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .bw-nb-tile, .bw-nb-dialog[open] { transition: none; animation: none; } }
 @media (max-width: 575px) { .bw-nb-close { top: -12px; right: -4px; } }
+.bw-nowrap { white-space: nowrap; }
