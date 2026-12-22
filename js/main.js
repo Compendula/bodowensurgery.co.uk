@@ -48,6 +48,18 @@
 				$('.header').removeClass("sticky");
 			}
 		});
+
+		/* Bodowen: keep the header's space when the menu bar sticks to the top,
+		   so the page length doesn't change and short pages don't flicker */
+		function bwReserveHeader() {
+			var h = document.querySelector('.header'), inner = h && h.querySelector('.header-inner');
+			if (!h || !inner || inner.classList.contains('sticky')) return;
+			h.style.minHeight = '';
+			h.style.minHeight = h.offsetHeight + 'px';
+		}
+		bwReserveHeader();
+		jQuery(window).on('load resize orientationchange', bwReserveHeader);
+		if (document.fonts && document.fonts.ready) document.fonts.ready.then(bwReserveHeader);
 		
 		$('.pro-features .get-pro').on( "click", function(){
 			$('.pro-features').toggleClass('active');
