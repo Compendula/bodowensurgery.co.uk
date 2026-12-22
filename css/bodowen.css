@@ -453,3 +453,7 @@ html.bw-nb-lock { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) { .bw-nb-tile, .bw-nb-dialog[open] { transition: none; animation: none; } }
 @media (max-width: 575px) { .bw-nb-close { top: -12px; right: -4px; } }
 .bw-nowrap { white-space: nowrap; }
+/* no caret or focus ring on mouse/touch click; keyboard users still see the ring */
+.bw-nb-close, .bw-nb-tile { user-select: none; -webkit-user-select: none; caret-color: transparent; -webkit-tap-highlight-color: transparent; }
+.bw-nb-close:focus:not(:focus-visible), .bw-nb-tile:focus:not(:focus-visible) { outline: none; }
+.bw-nb-dialog .bw-notice-paper:focus { outline: none; }

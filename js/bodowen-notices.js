@@ -6,6 +6,7 @@
 		if (!d) return;
 		lastTile = tile || document.querySelector('[data-notice="' + id + '"]');
 		if (typeof d.showModal === 'function') { d.showModal(); } else { d.setAttribute('open', ''); }
+		var paper = d.querySelector('.bw-notice-paper'); if (paper) paper.focus({ preventScroll: true });
 		document.documentElement.classList.add('bw-nb-lock');
 		if (history.replaceState) history.replaceState(null, '', '#' + id);
 	}
