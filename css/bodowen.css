@@ -472,3 +472,6 @@ html.bw-nb-lock { overflow: hidden; }
 @media (min-width:768px) and (max-width:991px){ .header .nav li a{font-size:14.5px; white-space:nowrap;} .header .logo img{max-width:300px;} }
 @media (max-width:767px){ .header .logo img{max-width:260px;} }
 @media (max-width:400px){ .header .logo img{max-width:225px;} }
+/* Logo centred in the header with equal space above and below */
+@media (min-width:992px){ .header .logo{ margin:14px 0; } }
+@media (min-width:1400px){ .header .logo{ margin:16px 0; } }
