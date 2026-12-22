@@ -426,11 +426,10 @@ body.bw-modal-open { overflow: hidden; }
 	padding: 26px 24px 20px; border: 0; border-top: 6px solid #1a76d1;
 	font-family: Georgia, 'Times New Roman', serif; color: #2b2b2b;
 	background: linear-gradient(180deg, rgba(255,255,255,.7), rgba(255,255,255,0) 35%), #fbfaf5;
-	transform: rotate(var(--tilt, -.8deg));
 	box-shadow: 0 1px 1px rgba(0,0,0,.15), 0 5px 9px rgba(0,0,0,.14), 0 14px 22px rgba(0,0,0,.12);
 	transition: transform .18s ease, box-shadow .18s ease;
 }
-.bw-nb-tile:hover, .bw-nb-tile:focus-visible { transform: rotate(0deg) translateY(-4px); box-shadow: 0 2px 3px rgba(0,0,0,.15), 0 10px 16px rgba(0,0,0,.16), 0 22px 32px rgba(0,0,0,.14); }
+.bw-nb-tile:hover, .bw-nb-tile:focus-visible { transform: translateY(-4px); box-shadow: 0 2px 3px rgba(0,0,0,.15), 0 10px 16px rgba(0,0,0,.16), 0 22px 32px rgba(0,0,0,.14); }
 .bw-nb-tile:focus-visible { outline: 3px solid #1a76d1; outline-offset: 4px; }
 .bw-nb-tile-title { font-size: 21px; font-weight: 700; line-height: 1.25; text-transform: uppercase; letter-spacing: .04em; color: #1a1a1a; }
 .bw-nb-tile-date { margin-top: 8px; font-style: italic; font-size: 15px; color: #555; }
