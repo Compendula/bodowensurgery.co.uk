@@ -475,3 +475,9 @@ html.bw-nb-lock { overflow: hidden; }
 /* Logo centred in the header with equal space above and below */
 @media (min-width:992px){ .header .logo{ margin:14px 0; } }
 @media (min-width:1400px){ .header .logo{ margin:16px 0; } }
+/* Access standards lists */
+ol.bw-standards { padding-left: 1.4em; }
+ol.bw-standards li { list-style: decimal; margin-bottom: 8px; padding-left: 4px; }
+.bw-standards-cy { margin-top: 30px; padding: 22px 26px; background: #f4f8fc; border-radius: 6px; }
+.bw-standards-cy h2 { margin-top: 0; }
+.bw-section h3 { font-size: 20px; margin: 24px 0 10px; }
