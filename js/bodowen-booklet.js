@@ -10,9 +10,9 @@
 	var sheets = Array.prototype.slice.call(book.querySelectorAll('.bk-sheet'));
 	var pages = sheets.map(function (s) { return s.querySelector('.bk-page'); });
 	var prevBtn = root.querySelector('.bk-prev'), nextBtn = root.querySelector('.bk-next');
-	var status = root.querySelector('.bk-status'), modeBtn = root.querySelector('.bk-mode');
+	var status = root.querySelector('.bk-status'), modeBtn = root.querySelector('.bk-mode'), fullBtn = root.querySelector('.bk-full-btn');
 	var N = sheets.length, DESIGN = 470, TURN = 700;
-	var spread = null, pos = 0, listMode = false, turning = null, queued = null, listKeep = 1;
+	var spread = null, pos = 0, listMode = false, turning = null, queued = null, listKeep = 1, full = false;
 	var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 	function el(cls) { var e = document.createElement('div'); e.className = cls; return e; }
@@ -29,13 +29,15 @@
 
 	function size() {
 		var w = stage.clientWidth;
+		if (full) w = window.innerWidth - 32;
 		var wantSpread = w >= 720;
-		var pw = Math.min(wantSpread ? w / 2 - 8 : w, DESIGN);
+		var pw = Math.min(wantSpread ? w / 2 - 8 : w, full ? 900 : DESIGN);
 		// fit the height of the screen too: below the sticky menu bar, with room for the arrows
 		var bar = document.querySelector('.header .header-inner');
-		var barH = bar ? bar.offsetHeight : 0;
+		var barH = full ? 0 : (bar ? bar.offsetHeight : 0);
 		var navH = (root.querySelector('.bk-nav') || {}).offsetHeight || 64;
-		var avail = window.innerHeight - barH - navH - 70;
+		var topH = full ? (root.querySelector('.bk-bar') || {}).offsetHeight || 60 : 0;
+		var avail = window.innerHeight - barH - topH - navH - (full ? 72 : 70);
 		pw = Math.floor(Math.max(240, Math.min(pw, avail / 1.414)));
 		root.style.setProperty('--pw', pw + 'px');
 		root.style.setProperty('--k', pw / DESIGN);
@@ -130,6 +132,7 @@
 		}, TURN);
 	}
 	function fitView() {
+		if (full) return;
 		var bar = document.querySelector('.header .header-inner');
 		var top = stage.getBoundingClientRect().top - (bar ? bar.offsetHeight : 0) - 10;
 		var bottom = root.querySelector('.bk-nav').getBoundingClientRect().bottom - window.innerHeight + 10;
@@ -191,11 +194,32 @@
 	}
 	modeBtn.addEventListener('click', function () { setList(!listMode); });
 
+	// -------- full screen (a fixed layer over the page; real full screen where the browser allows it)
+	function setFull(on) {
+		if (on === full) return;
+		full = on;
+		root.classList.toggle('bk-full', on);
+		document.documentElement.classList.toggle('bk-full-open', on);
+		fullBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+		fullBtn.innerHTML = on ? '<i class="fa fa-compress" aria-hidden="true"></i> <span>Close full screen</span>' : '<i class="fa fa-expand" aria-hidden="true"></i> <span>Full screen</span>';
+		try {
+			if (on && root.requestFullscreen && !document.fullscreenElement) root.requestFullscreen().catch(function () {});
+			if (!on && document.fullscreenElement) document.exitFullscreen().catch(function () {});
+		} catch (e) {}
+		if (listMode) setList(false);
+		listKeep = currentPage();
+		spread = null; size(); show();
+		if (on) stage.focus({ preventScroll: true }); else root.scrollIntoView({ block: 'start' });
+	}
+	fullBtn.addEventListener('click', function () { setFull(!full); });
+	document.addEventListener('fullscreenchange', function () { if (!document.fullscreenElement && full) setFull(false); else if (full) { listKeep = currentPage(); spread = null; size(); show(); } });
+	document.addEventListener('keydown', function (e) { if (full && e.key === 'Escape') setFull(false); });
+
 	// start
 	sheets.forEach(function (s) { store.appendChild(s); });
 	book.appendChild(slotL); book.appendChild(slotR); root.appendChild(store);
 	root.classList.add('bk-ready');
 	size(); show();
 	var rt = null;
-	window.addEventListener('resize', function () { if (listMode) return; clearTimeout(rt); rt = setTimeout(size, 150); });
+	window.addEventListener('resize', function () { if (listMode) return; clearTimeout(rt); rt = setTimeout(function () { var keep = currentPage(); spread = null; size(); pos = Math.min(posForPage(keep), maxPos()); show(); }, 150); });
 })();

@@ -142,3 +142,18 @@
 }
 .bk-bar .bk-hint { margin: 0; flex: 1 1 320px; }
 .bk-after { margin-top: 8px; text-align: center; color: #4f4a42; }
+
+/* full screen view: the booklet on its own over the whole window, no menu, banner or snow */
+.bk-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.bk-full-btn{display:inline-flex;align-items:center;gap:8px;background:#1a76d1;color:#fff;border:2px solid #1a76d1;border-radius:30px;padding:9px 20px;font-weight:600;font-size:15px;cursor:pointer;line-height:1.2}
+.bk-full-btn:hover,.bk-full-btn:focus-visible{background:#0d5ca8;border-color:#0d5ca8}
+.bk-full-btn:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
+html.bk-full-open,html.bk-full-open body{overflow:hidden!important}
+.bk.bk-full{position:fixed!important;inset:0;z-index:100000;margin:0!important;max-width:none!important;width:100vw;height:100vh;height:100dvh;overflow:auto;background:#eef2f6;padding:12px 16px;display:flex;flex-direction:column;align-items:stretch}
+.bk.bk-full .bk-bar{margin:0 0 8px}
+.bk.bk-full .bk-hint{font-size:14px}
+.bk.bk-full .bk-stage{flex:1 1 auto;display:flex;align-items:center;justify-content:center}
+.bk.bk-full .bk-nav{margin-top:8px}
+html.bk-full-open #bw-snow,html.bk-full-open canvas.bw-snow,html.bk-full-open .bw-snow-toggle,html.bk-full-open .scrollUp,html.bk-full-open #scrollUp{display:none!important}
+@media print{.bk-full-btn{display:none}}
+@media (max-width:600px){.bk.bk-full .bk-hint{display:none}}
