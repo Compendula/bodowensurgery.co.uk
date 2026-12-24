@@ -140,3 +140,5 @@
 	.bk-nav, .bk-hint, .bk-mode, .bk-leaf { display: none !important; }
 	.bk-book { transform: none !important; }
 }
+.bk-bar .bk-hint { margin: 0; flex: 1 1 320px; }
+.bk-after { margin-top: 8px; text-align: center; color: #4f4a42; }
