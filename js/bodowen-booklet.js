@@ -30,7 +30,13 @@
 	function size() {
 		var w = stage.clientWidth;
 		var wantSpread = w >= 720;
-		var pw = Math.floor(Math.min(wantSpread ? w / 2 - 8 : w, DESIGN));
+		var pw = Math.min(wantSpread ? w / 2 - 8 : w, DESIGN);
+		// fit the height of the screen too: below the sticky menu bar, with room for the arrows
+		var bar = document.querySelector('.header .header-inner');
+		var barH = bar ? bar.offsetHeight : 0;
+		var navH = (root.querySelector('.bk-nav') || {}).offsetHeight || 64;
+		var avail = window.innerHeight - barH - navH - 70;
+		pw = Math.floor(Math.max(240, Math.min(pw, avail / 1.414)));
 		root.style.setProperty('--pw', pw + 'px');
 		root.style.setProperty('--k', pw / DESIGN);
 		if (wantSpread !== spread) {
@@ -123,6 +129,12 @@
 			if (queued !== null) { var q = queued; queued = null; turn(q); }
 		}, TURN);
 	}
+	function fitView() {
+		var bar = document.querySelector('.header .header-inner');
+		var top = stage.getBoundingClientRect().top - (bar ? bar.offsetHeight : 0) - 10;
+		var bottom = root.querySelector('.bk-nav').getBoundingClientRect().bottom - window.innerHeight + 10;
+		if (top < 0 || bottom > 0) window.scrollBy({ top: top < 0 ? top : Math.min(bottom, top), behavior: reduce ? 'auto' : 'smooth' });
+	}
 	function next() { turn((queued !== null ? queued : pos) + 1); }
 	function prev() { turn((queued !== null ? queued : pos) - 1); }
 	function goPage(n) {
@@ -130,8 +142,8 @@
 		turn(posForPage(n)); stage.focus({ preventScroll: true });
 	}
 
-	prevBtn.addEventListener('click', prev);
-	nextBtn.addEventListener('click', next);
+	prevBtn.addEventListener('click', function () { prev(); fitView(); });
+	nextBtn.addEventListener('click', function () { next(); fitView(); });
 	root.addEventListener('click', function (e) {
 		var g = e.target.closest('.bk-goto');
 		if (g) { e.preventDefault(); goPage(parseInt(g.getAttribute('data-page'), 10)); }
