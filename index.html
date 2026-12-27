@@ -92,7 +92,7 @@
 		<!-- End Header Area -->
 
 		<!-- Pop-up message (needs OK to close) -->
-		<div class="bw-modal" id="bw-modal" role="dialog" aria-modal="true" aria-labelledby="bw-modal-title" aria-describedby="bw-modal-text" hidden>
+		<div class="bw-modal" id="bw-modal" role="dialog" aria-modal="true" aria-labelledby="bw-modal-title" aria-describedby="bw-modal-text">
 			<div class="bw-modal-box">
 				<div class="bw-modal-icon" aria-hidden="true"><i class="fa fa-exclamation-triangle"></i></div>
 				<h2 id="bw-modal-title">Important information</h2>
@@ -105,7 +105,10 @@
 				<button type="button" class="bw-modal-ok" id="bw-modal-ok">OK</button>
 			</div>
 		</div>
-		<script src="js/bodowen-popup.js?v=3" defer></script>
+		<noscript><style>#bw-modal{display:none!important}</style></noscript>
+		<script>/* show the message with the page itself (no waiting for scripts); hide it straight away if already seen this visit */
+		(function(){var m=document.getElementById('bw-modal');try{if(sessionStorage.getItem('bw-popup-phone-2026-12-21')==='1'){m.hidden=true;return}}catch(e){}document.body.classList.add('bw-modal-open')})();</script>
+		<script src="js/bodowen-popup.js?v=4" defer></script>
 
 		<!-- Christmas greeting -->
 		<section class="bw-xmas-card" data-xmas aria-labelledby="bw-xmas-title">
@@ -401,7 +404,6 @@
 		<script src="js/steller.js"></script>
 		<script src="js/wow.min.js"></script>
 		<script src="js/jquery.magnific-popup.min.js"></script>
-		<script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/2.0.3/waypoints.min.js"></script>
 		<script src="js/bootstrap.min.js"></script>
 		<script src="js/main.js?v=20261227"></script>
 		<script src="js/bodowen-listen.js"></script>

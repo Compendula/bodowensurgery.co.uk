@@ -10,7 +10,7 @@
 
 	function seen() { try { return sessionStorage.getItem(KEY) === '1'; } catch (e) { return false; } }
 	function remember() { try { sessionStorage.setItem(KEY, '1'); } catch (e) {} }
-	if (ONCE_PER_VISIT && seen()) return;
+	if (ONCE_PER_VISIT && seen()) { modal.hidden = true; document.body.classList.remove('bw-modal-open'); return; }
 
 	var lastFocus = document.activeElement;
 	modal.hidden = false;
