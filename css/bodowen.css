@@ -485,3 +485,8 @@ ol.bw-standards li { list-style: decimal; margin-bottom: 8px; padding-left: 4px;
 .header .top-link { display: flex; flex-wrap: wrap; align-items: center; column-gap: 10px; }
 .header .top-link li { margin-right: 0 !important; }
 @media (min-width: 992px) and (max-width: 1199px) { .header .top-link li a, .header .top-link li button { font-size: 12.5px; } }
+
+/* home page boxes: headings are h2 (correct order after the h1) but keep the old look */
+.schedule .single-schedule h2.bw-box-h{font-size:20px;font-weight:600;display:block;text-transform:capitalize;color:#fff;margin-top:13px;line-height:1.2}
+/* phones get a smaller copy of the slider photo */
+@media (max-width:767px){.slider .single-slider{background-image:url('../img/slider4-800.jpg')!important}}

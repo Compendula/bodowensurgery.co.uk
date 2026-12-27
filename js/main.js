@@ -80,6 +80,8 @@
 			duration: 300,
 			closeOnClick:true,
 		});
+		// give the mobile menu button a name screen readers can announce
+		$('.slicknav_btn').attr({'aria-label':'Menu','title':'Menu'});
 		
 		/*===============================
 			Hero Slider JS
