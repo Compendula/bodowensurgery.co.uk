@@ -490,3 +490,11 @@ ol.bw-standards li { list-style: decimal; margin-bottom: 8px; padding-left: 4px;
 .schedule .single-schedule h2.bw-box-h{font-size:20px;font-weight:600;display:block;text-transform:capitalize;color:#fff;margin-top:13px;line-height:1.2}
 /* phones get a smaller copy of the slider photo */
 @media (max-width:767px){.slider .single-slider{background-image:url('../img/slider4-800.jpg')!important}}
+
+/* a link button inside a notice */
+.bw-nb-body p.bw-nb-cta { margin: 20px 0; }
+.bw-nb-body a.bw-nb-btn { display: inline-block; background: #1A76D1; color: #fff; padding: 12px 24px; border-radius: 30px; font-weight: 600; font-size: 16px; text-decoration: none; }
+.bw-nb-body a.bw-nb-btn:hover, .bw-nb-body a.bw-nb-btn:focus-visible { background: #0B3C5D; color: #fff; }
+.bw-nb-body a.bw-nb-btn:focus-visible { outline: 3px solid #ffbf47; outline-offset: 2px; }
+.bw-nb-body a.bw-nb-btn i { margin-left: 6px; }
+.bw-nb-body a:not(.bw-nb-btn) { color: #1A76D1; text-decoration: underline; }
