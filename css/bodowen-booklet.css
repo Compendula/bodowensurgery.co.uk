@@ -112,7 +112,7 @@
 .bk-cover-page .bk-pin { display: flex; }
 .bk-cover, .bk-back { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 9%; border: calc(var(--pw) * .018) solid #1a76d1; margin: calc(var(--pw) * .045); }
 .bk-cover-logo { width: 88%; height: auto; margin-bottom: 1.4em; }
-.bk-cover-title { font-size: 2.3em !important; font-weight: 700; color: #0b3c5d !important; margin: 0 0 .1em !important; font-family: 'Poppins', Arial, sans-serif; }
+.bk-cover-title { font-size: 2.3em !important; font-weight: 700; color: #0b3c5d !important; margin: 0 0 .1em !important; font-family: 'Poppins', 'Poppins Fallback', Arial, sans-serif; }
 .bk-cover-sub { font-size: 1.15em !important; color: #135ea8 !important; margin-bottom: 1.4em !important; }
 .bk-cover-sketch { width: 78%; height: auto; opacity: .9; mix-blend-mode: multiply; margin-bottom: 1.2em; }
 .bk-cover-addr { font-size: .95em !important; }

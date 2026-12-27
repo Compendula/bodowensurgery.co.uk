@@ -253,7 +253,7 @@ table.bw-table small { display: block; color: #777; }
 .bw-stat-icon { position: relative; flex: 0 0 56px; height: 56px; border-radius: 50%; background: var(--c); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 26px; }
 .bw-stat-icon .bw-stat-badge { position: absolute; top: 6px; right: 6px; font-size: 13px; }
 .bw-section .bw-stat p { margin: 0; line-height: 1.35; }
-.bw-section .bw-stat .bw-stat-num { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 34px; line-height: 1.1; color: var(--c); }
+.bw-section .bw-stat .bw-stat-num { font-family: 'Poppins', 'Poppins Fallback', sans-serif; font-weight: 700; font-size: 34px; line-height: 1.1; color: var(--c); }
 .bw-section .bw-stat .bw-stat-label { font-weight: 600; color: #0B3C5D; font-size: 15px; margin-top: 2px; }
 .bw-section .bw-stat .bw-stat-extra { color: var(--c); font-weight: 600; font-size: 14px; }
 .bw-section .bw-stat .bw-stat-change { color: #555; font-size: 13.5px; margin-top: 8px; }
@@ -436,7 +436,7 @@ body.bw-modal-open { overflow: hidden; }
 .bw-nb-tile:focus-visible { outline: 3px solid #1a76d1; outline-offset: 4px; }
 .bw-nb-tile-title { font-size: 21px; font-weight: 700; line-height: 1.25; text-transform: uppercase; letter-spacing: .04em; color: #1a1a1a; }
 .bw-nb-tile-date { margin-top: 8px; font-style: italic; font-size: 15px; color: #4f4a42; }
-.bw-nb-tile-open { margin-top: auto; padding-top: 18px; font-family: 'Poppins', Arial, sans-serif; font-size: 14px; font-weight: 600; color: #135ea8; }
+.bw-nb-tile-open { margin-top: auto; padding-top: 18px; font-family: 'Poppins', 'Poppins Fallback', Arial, sans-serif; font-size: 14px; font-weight: 600; color: #135ea8; }
 .bw-nb-dialog { position: fixed; inset: 0; margin: auto; height: fit-content; border: 0; padding: 0; background: transparent; color: inherit; width: min(760px, 94vw); max-width: none; max-height: 92vh; overflow: visible; }
 .bw-nb-dialog:not([open]) { display: none !important; }
 .bw-nb-dialog[open] { display: block; animation: bw-nb-in .22s ease-out; }
