@@ -25,7 +25,7 @@
 		<!-- Template CSS -->
 		<link rel="stylesheet" href="css/template.min.css?v=2">
 		<!-- Bodowen additions -->
-		<link rel="stylesheet" href="css/bodowen.css?v=20261231e">
+		<link rel="stylesheet" href="css/bodowen.css?v=20261231f">
 		<link rel="stylesheet" href="css/bodowen-christmas.css?v=4">
     </head>
     <body>
@@ -161,6 +161,92 @@
 		(function(){var m=document.getElementById('bw-modal');try{if(sessionStorage.getItem('bw-popup-phone-2026-12-21')==='1'){m.hidden=true;return}}catch(e){}document.body.classList.add('bw-modal-open')})();</script>
 		<script src="js/bodowen-popup.js?v=4" defer></script>
 
+		<!-- Notice banner -->
+		<div class="bw-banner" role="region" aria-label="Important notice">
+			<div class="container">
+				<p><i class="fa fa-exclamation-triangle" aria-hidden="true"></i> <strong>Mask wearing policy:</strong> due to seasonal respiratory viruses, we have introduced a mask wearing policy to protect our patients and staff. Masks are available from the reception window.</p>
+			</div>
+		</div>
+
+		<!-- Hero -->
+		<section class="bw-hero" aria-labelledby="bw-hero-title">
+			<picture class="bw-hero-photo">
+				<source media="(max-width: 767px)" srcset="img/slider4-800.jpg">
+				<img src="img/slider4-1920.jpg" alt="The entrance to Bodowen Surgery" width="1920" height="1083" fetchpriority="high">
+			</picture>
+			<div class="container">
+				<div class="bw-hero-text">
+					<p class="bw-hero-cy" lang="cy">Croeso i Feddygfa Bodowen</p>
+					<h1 id="bw-hero-title">Welcome to Bodowen Surgery</h1>
+					<p class="bw-hero-lead">Your GP practice in Holywell. For a same-day appointment, please call from 8.00am.</p>
+					<p class="bw-hero-status" id="bw-open-status" hidden><span class="bw-dot" aria-hidden="true"></span><span class="bw-status-text"></span></p>
+					<div class="bw-hero-actions">
+						<a class="bw-hero-btn bw-hero-main" href="tel:01352710529"><i class="fa fa-phone" aria-hidden="true"></i> Call 01352 710529</a>
+						<a class="bw-hero-btn" href="patient_information.html#prescriptions">Repeat prescriptions</a>
+						<a class="bw-hero-btn" href="services.html#minor-illness">Minor Illness Clinic</a>
+					</div>
+				</div>
+			</div>
+		</section>
+		<script src="js/bodowen-open.js?v=1" defer></script>
+		<!--/ End Hero -->
+
+		<!-- Schedule Area -->
+		<style>
+			/* Make the three home page boxes the same height */
+			.schedule .row > [class*="col-"] { display: flex !important; }
+			.schedule .single-schedule { width: 100% !important; height: auto !important; }
+		</style>
+		<section class="schedule">
+			<div class="container">
+				<div class="schedule-inner">
+					<div class="row">
+						<div class="col-lg-4 col-md-6 col-12">
+							<div class="single-schedule first">
+								<div class="inner">
+									<div class="icon"><i class="fa fa-user-md"></i></div>
+									<div class="single-content">
+										<span>Registering, appointments, prescriptions</span>
+										<h2 class="bw-box-h">Patient Information</h2>
+										<a href="patient_information.html">LEARN MORE<span class="sr-only"> about patient information</span><i class="fa fa-long-arrow-right" aria-hidden="true"></i></a>
+										<a href="practice-booklet.html" class="bw-booklet-link">READ OUR PRACTICE BOOKLET<i class="fa fa-long-arrow-right"></i></a>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-lg-4 col-md-6 col-12">
+							<div class="single-schedule middle">
+								<div class="inner">
+									<div class="icon"><i class="fa fa-medkit" aria-hidden="true"></i></div>
+									<div class="single-content">
+										<span>Doctors' and nurses' surgery times</span>
+										<h2 class="bw-box-h">Clinical Timetable</h2>
+										<a href="Clinical-timetable.html">LEARN MORE<span class="sr-only"> about the clinical timetable</span><i class="fa fa-long-arrow-right" aria-hidden="true"></i></a>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-lg-4 col-md-12 col-12">
+							<div class="single-schedule last">
+								<div class="inner">
+									<div class="icon"><i class="fa fa-clock-o" aria-hidden="true"></i></div>
+									<div class="single-content">
+										<h2 class="bw-box-h">Our Opening Hours</h2>
+										<ul class="time-sidual">
+											<li class="day">Monday &ndash; Friday <span>8.00am &ndash; 6.00pm</span></li>
+											<li class="day">6.00pm &ndash; 6.30pm <span>Emergencies only</span></li>
+											<li class="day">Saturday &amp; Sunday <span>CLOSED</span></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!--/ End Schedule Area -->
+
 		<!-- Christmas greeting -->
 		<section class="bw-xmas-card" data-xmas aria-labelledby="bw-xmas-title">
 			<div class="container">
@@ -224,111 +310,6 @@
 		</section>
 
 
-		<!-- Notice banner -->
-		<div class="bw-banner" role="region" aria-label="Important notice">
-			<div class="container">
-				<p><i class="fa fa-exclamation-triangle" aria-hidden="true"></i> <strong>Mask wearing policy:</strong> due to seasonal respiratory viruses, we have introduced a mask wearing policy to protect our patients and staff. Masks are available from the reception window.</p>
-			</div>
-		</div>
-
-		<!-- Slider Area -->
-		<section class="slider">
-			<div class="hero-slider">
-				<div class="single-slider" style="background-image:url('img/slider4-1920.jpg')">
-					<div class="container">
-						<div class="row">
-							<div class="col-lg-7">
-								<div class="text">
-									<h1><span>Welcome to Bodowen Surgery</span></h1>
-									<p>This website is designed to help you make the most of the services we offer at our practice. We hope you find the information useful.</p>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="single-slider" style="background-image:url('img/slider4-1920.jpg')">
-					<div class="container">
-						<div class="row">
-							<div class="col-lg-7">
-								<div class="text">
-									<h1><span>Same-day Minor Illness Clinic</span></h1>
-									<p>Our nurse-led Minor Illness Clinic runs every weekday. Appointments can be booked on the day by calling 01352 710529 from 8.00am.</p>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="single-slider" style="background-image:url('img/slider4-1920.jpg')">
-					<div class="container">
-						<div class="row">
-							<div class="col-lg-7">
-								<div class="text">
-									<h1><span>Repeat prescriptions</span></h1>
-									<p>Order your repeat medication through the NHS Wales App, by email, by post or in person. Please allow 72 hours (3 working days).</p>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-		<!--/ End Slider Area -->
-
-		<!-- Schedule Area -->
-		<style>
-			/* Make the three home page boxes the same height */
-			.schedule .row > [class*="col-"] { display: flex !important; }
-			.schedule .single-schedule { width: 100% !important; height: auto !important; }
-		</style>
-		<section class="schedule">
-			<div class="container">
-				<div class="schedule-inner">
-					<div class="row">
-						<div class="col-lg-4 col-md-6 col-12">
-							<div class="single-schedule first">
-								<div class="inner">
-									<div class="icon"><i class="fa fa-user-md"></i></div>
-									<div class="single-content">
-										<span>Registering, appointments, prescriptions</span>
-										<h2 class="bw-box-h">Patient Information</h2>
-										<a href="patient_information.html">LEARN MORE<span class="sr-only"> about patient information</span><i class="fa fa-long-arrow-right" aria-hidden="true"></i></a>
-										<a href="practice-booklet.html" class="bw-booklet-link">READ OUR PRACTICE BOOKLET<i class="fa fa-long-arrow-right"></i></a>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-lg-4 col-md-6 col-12">
-							<div class="single-schedule middle">
-								<div class="inner">
-									<div class="icon"><i class="fa fa-medkit" aria-hidden="true"></i></div>
-									<div class="single-content">
-										<span>Doctors' and nurses' surgery times</span>
-										<h2 class="bw-box-h">Clinical Timetable</h2>
-										<a href="Clinical-timetable.html">LEARN MORE<span class="sr-only"> about the clinical timetable</span><i class="fa fa-long-arrow-right" aria-hidden="true"></i></a>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-lg-4 col-md-12 col-12">
-							<div class="single-schedule last">
-								<div class="inner">
-									<div class="icon"><i class="fa fa-clock-o" aria-hidden="true"></i></div>
-									<div class="single-content">
-										<h2 class="bw-box-h">Our Opening Hours</h2>
-										<ul class="time-sidual">
-											<li class="day">Monday &ndash; Friday <span>8.00am &ndash; 6.00pm</span></li>
-											<li class="day">6.00pm &ndash; 6.30pm <span>Emergencies only</span></li>
-											<li class="day">Saturday &amp; Sunday <span>CLOSED</span></li>
-										</ul>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-		<!--/ End Schedule Area -->
 
 		<!-- Welcome -->
 		<section class="bw-section">
