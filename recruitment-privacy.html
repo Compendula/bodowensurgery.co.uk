@@ -23,7 +23,7 @@
 		<!-- Template CSS -->
 		<link rel="stylesheet" href="css/template.min.css?v=2">
 		<!-- Bodowen additions -->
-		<link rel="stylesheet" href="css/bodowen.css?v=20261227c">
+		<link rel="stylesheet" href="css/bodowen.css?v=20261231c">
 		<link rel="stylesheet" href="css/bodowen-christmas.css?v=4">
     </head>
     <body>
@@ -72,12 +72,67 @@
 										<ul class="nav menu">
 											<li><a href="index.html">Home</a></li>
 											<li><a href="our-team.html">Our Team</a></li>
-											<li><a href="services.html">Services</a></li>
-											<li><a href="patient_information.html">Patient Info</a></li>
+											<li class="bw-has-dd"><a href="services.html">Services</a><button type="button" class="bw-dd-toggle" aria-expanded="false" aria-controls="dd-services"><span class="sr-only">Show Services menu</span><svg viewBox="0 0 12 8" width="11" height="8" aria-hidden="true" focusable="false"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+												<div class="bw-dd" id="dd-services">
+													<ul>
+														<li style="--i:0"><a href="services.html#nursing">Nursing services</a></li>
+														<li style="--i:1"><a href="services.html#blood-tests">Blood tests</a></li>
+														<li style="--i:2"><a href="services.html#minor-illness">Minor Illness Clinic</a></li>
+														<li style="--i:3"><a href="services.html#minor-injuries">Minor Injuries Unit</a></li>
+														<li style="--i:4"><a href="services.html#minor-surgery">Minor surgery</a></li>
+														<li style="--i:5"><a href="services.html#dispensary">Dispensary</a></li>
+														<li style="--i:6"><a href="services.html#community">District nurses &amp; health visitor</a></li>
+														<li style="--i:7"><a href="private-services.html">Non-GMS (Private Work)</a></li>
+													</ul>
+												</div>
+											</li>
+											<li class="bw-has-dd bw-mega"><a href="patient_information.html">Patient Info</a><button type="button" class="bw-dd-toggle" aria-expanded="false" aria-controls="dd-patient-information"><span class="sr-only">Show Patient Info menu</span><svg viewBox="0 0 12 8" width="11" height="8" aria-hidden="true" focusable="false"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+												<div class="bw-dd" id="dd-patient-information">
+													<div class="bw-dd-col"><p class="bw-dd-head" style="--i:0">Using the surgery</p>
+													<ul>
+														<li style="--i:1"><a href="patient_information.html#appointments">Appointments</a></li>
+														<li style="--i:2"><a href="patient_information.html#your-appointment">Your 10-minute appointment</a></li>
+														<li style="--i:3"><a href="patient_information.html#home-visits">Home visits</a></li>
+														<li style="--i:4"><a href="patient_information.html#test-results">Test results</a></li>
+														<li style="--i:5"><a href="patient_information.html#prescriptions">Repeat prescriptions</a></li>
+														<li style="--i:6"><a href="patient_information.html#out-of-hours">Out of hours</a></li>
+														<li style="--i:7"><a href="patient_information.html#staff-training">Staff training closures</a></li>
+													</ul></div>
+													<div class="bw-dd-col"><p class="bw-dd-head" style="--i:1">Your records &amp; feedback</p>
+													<ul>
+														<li style="--i:2"><a href="patient_information.html#registering">Registering &amp; practice area</a></li>
+														<li style="--i:3"><a href="patient_information.html#details">Changing your details</a></li>
+														<li style="--i:4"><a href="patient_information.html#confidentiality">Confidentiality</a></li>
+														<li style="--i:5"><a href="patient_information.html#medical-reports">Medical reports</a></li>
+														<li style="--i:6"><a href="patient_information.html#feedback">Feedback</a></li>
+														<li style="--i:7"><a href="complaints.html">Comments &amp; complaints</a></li>
+														<li style="--i:8"><a href="patient_information.html#health-board">Health board</a></li>
+													</ul></div>
+													<div class="bw-dd-col"><p class="bw-dd-head" style="--i:2">Health advice</p>
+													<ul>
+														<li style="--i:3"><a href="health-advice.html#right-service">Choosing the right service</a></li>
+														<li style="--i:4"><a href="health-advice.html#pharmacy">Your local pharmacy</a></li>
+														<li style="--i:5"><a href="health-advice.html#app">NHS Wales App</a></li>
+														<li style="--i:6"><a href="health-advice.html#fit-notes">Fit notes</a></li>
+														<li style="--i:7"><a href="health-advice.html#screening">Cervical screening</a></li>
+														<li style="--i:8"><a href="health-advice.html#vaccinations">Vaccinations</a></li>
+														<li style="--i:9"><a href="health-advice.html#mental-health">Mental health support</a></li>
+													</ul></div>
+													<div class="bw-dd-col"><p class="bw-dd-head" style="--i:3">Guides &amp; help</p>
+													<ul>
+														<li style="--i:4"><a href="faqs.html">Frequently asked questions</a></li>
+														<li style="--i:5"><a href="practice-booklet.html">Practice booklet</a></li>
+														<li style="--i:6"><a href="patient_information.html#audio-leaflet">Audio leaflet</a></li>
+														<li style="--i:7"><a href="qi-projects.html">Quality improvement projects</a></li>
+														<li style="--i:8"><a href="Access%20Standards.html">Access standards</a></li>
+													</ul></div>
+												</div>
+											</li>
 											<li><a href="Clinical-timetable.html">Clinical Timetable</a></li>
 											<li><a href="notice-board.html">Noticeboard</a></li>
 											<li><a href="contact.html">Contact Us</a></li>
 										</ul>
+										<ul id="bw-mobile-menu" hidden><li><a href="index.html">Home</a></li><li><a href="our-team.html">Our Team</a></li><li><a href="services.html">Services</a><ul><li><a href="services.html#nursing">Nursing services</a></li><li><a href="services.html#blood-tests">Blood tests</a></li><li><a href="services.html#minor-illness">Minor Illness Clinic</a></li><li><a href="services.html#minor-injuries">Minor Injuries Unit</a></li><li><a href="services.html#minor-surgery">Minor surgery</a></li><li><a href="services.html#dispensary">Dispensary</a></li><li><a href="services.html#community">District nurses &amp; health visitor</a></li><li><a href="private-services.html">Non-GMS (Private Work)</a></li></ul></li><li><a href="patient_information.html">Patient Info</a><ul><li><a href="patient_information.html#appointments">Appointments</a></li><li><a href="patient_information.html#your-appointment">Your 10-minute appointment</a></li><li><a href="patient_information.html#home-visits">Home visits</a></li><li><a href="patient_information.html#test-results">Test results</a></li><li><a href="patient_information.html#prescriptions">Repeat prescriptions</a></li><li><a href="patient_information.html#out-of-hours">Out of hours</a></li><li><a href="patient_information.html#staff-training">Staff training closures</a></li><li><a href="patient_information.html#registering">Registering &amp; practice area</a></li><li><a href="patient_information.html#details">Changing your details</a></li><li><a href="patient_information.html#confidentiality">Confidentiality</a></li><li><a href="patient_information.html#medical-reports">Medical reports</a></li><li><a href="patient_information.html#feedback">Feedback</a></li><li><a href="complaints.html">Comments &amp; complaints</a></li><li><a href="patient_information.html#health-board">Health board</a></li><li><a href="health-advice.html#right-service">Choosing the right service</a></li><li><a href="health-advice.html#pharmacy">Your local pharmacy</a></li><li><a href="health-advice.html#app">NHS Wales App</a></li><li><a href="health-advice.html#fit-notes">Fit notes</a></li><li><a href="health-advice.html#screening">Cervical screening</a></li><li><a href="health-advice.html#vaccinations">Vaccinations</a></li><li><a href="health-advice.html#mental-health">Mental health support</a></li><li><a href="faqs.html">Frequently asked questions</a></li><li><a href="practice-booklet.html">Practice booklet</a></li><li><a href="patient_information.html#audio-leaflet">Audio leaflet</a></li><li><a href="qi-projects.html">Quality improvement projects</a></li><li><a href="Access%20Standards.html">Access standards</a></li></ul></li><li><a href="Clinical-timetable.html">Clinical Timetable</a></li><li><a href="notice-board.html">Noticeboard</a></li><li><a href="contact.html">Contact Us</a></li></ul>
 									</nav>
 								</div>
 							</div>
@@ -278,7 +333,8 @@
 		<script src="js/wow.min.js"></script>
 		<script src="js/jquery.magnific-popup.min.js"></script>
 		<script src="js/bootstrap.min.js"></script>
-		<script src="js/main.js?v=20261227"></script>
+		<script src="js/main.js?v=20261231b"></script>
+		<script src="js/bodowen-menu.js?v=2"></script>
 		<script src="js/bodowen-listen.js"></script>
 		<script src="js/bodowen-translate.js"></script>
 		<script src="js/bodowen-christmas.js?v=4"></script>

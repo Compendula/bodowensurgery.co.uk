@@ -75,11 +75,18 @@
 		/*====================================
 			Mobile Menu
 		======================================*/ 	
-		$('.menu').slicknav({
+		// phone menu: built from the nested list the generator writes (#bw-mobile-menu), so the dropdown
+		// sections appear as expandable groups. Tapping a name opens the page; tapping its arrow shows the sections.
+		$($('#bw-mobile-menu').length ? '#bw-mobile-menu' : '.menu').slicknav({
 			prependTo:".mobile-nav",
 			duration: 300,
+			easingOpen: 'swing',
+			allowParentLinks: true,
+			closedSymbol: '<svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+			openedSymbol: '<svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true" style="transform:rotate(180deg)"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
 			closeOnClick:true,
 		});
+		$('.slicknav_nav').removeAttr('hidden');
 		// give the mobile menu button a name screen readers can announce
 		$('.slicknav_btn').attr({'aria-label':'Menu','title':'Menu'});
 		
