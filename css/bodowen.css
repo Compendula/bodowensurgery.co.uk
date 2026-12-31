@@ -688,3 +688,10 @@ ol.bw-standards li { list-style: decimal; margin-bottom: 8px; padding-left: 4px;
 @media (min-width:768px) and (max-width:991px){ .header{--nav-pad:22px;} .header .logo{margin-top:20px;} .header .nav > li > a::before{left:2px;} .header .nav > li.active > a::before,.header .nav > li:hover > a::before,.header .nav > li.bw-has-dd.active > a::before,.header .nav > li.bw-has-dd:hover > a::before{width:calc(100% - 4px);} }
 @media (max-width:767px){ .header .logo{margin:22px 0;} .header .slicknav_menu .slicknav_btn{top:calc(22px + min(290px,100vw - 100px) * .0838);} }
 @media (min-width:768px) and (max-width:991px){ .bw-section [id], section[id] { scroll-margin-top: 158px; } }
+
+/* Only one menu line at a time: the current page's line tucks away while another item is pointed at or open */
+.header .main-menu .nav:has(> li:not(.active):hover) > li.active > a::before,
+.header .main-menu .nav:has(> li:not(.active).bw-open) > li.active > a::before,
+.header .main-menu .nav:has(> li:not(.active) > :focus-visible) > li.active:not(:hover) > a::before { width: 0; opacity: 0; }
+.header .nav > li.bw-has-dd.bw-open > a::before,
+.header .nav > li > a:focus-visible::before { width: calc(100% - 12px); opacity: 1; visibility: visible; }
