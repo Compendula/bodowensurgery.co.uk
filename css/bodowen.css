@@ -498,3 +498,26 @@ ol.bw-standards li { list-style: decimal; margin-bottom: 8px; padding-left: 4px;
 .bw-nb-body a.bw-nb-btn:focus-visible { outline: 3px solid #ffbf47; outline-offset: 2px; }
 .bw-nb-body a.bw-nb-btn i { margin-left: 6px; }
 .bw-nb-body a:not(.bw-nb-btn) { color: #1A76D1; text-decoration: underline; }
+
+/* FAQ page: search box and open/close questions */
+.bw-faq-tools { margin: 0 0 24px; max-width: 640px; }
+.bw-faq-tools label { display: block; font-weight: 600; color: #2C2D3F; margin-bottom: 6px; font-size: 16px; }
+.bw-faq-tools input { width: 100%; font-size: 17px; padding: 12px 16px; border: 2px solid #c9d3df; border-radius: 8px; font-family: inherit; color: #2C2D3F; background: #fff; }
+.bw-faq-tools input:focus { border-color: #1A76D1; outline: 3px solid #ffbf47; outline-offset: 1px; }
+.bw-faq-count { margin: 8px 0 0; font-size: 15px; color: #555; min-height: 1.4em; }
+.bw-faq-group { margin-top: 36px; }
+.bw-faq-group h2 { margin-bottom: 14px; }
+.bw-faq { border: 1px solid #dfe6ee; border-radius: 8px; margin: 0 0 10px; background: #fff; }
+.bw-faq summary { list-style: none; cursor: pointer; padding: 15px 52px 15px 18px; font-weight: 600; font-size: 17px; color: #2C2D3F; position: relative; line-height: 1.45; }
+.bw-faq summary::-webkit-details-marker { display: none; }
+.bw-faq summary::after { content: "+"; position: absolute; right: 18px; top: 50%; transform: translateY(-50%); width: 26px; height: 26px; border-radius: 50%; background: #1A76D1; color: #fff; font-size: 20px; line-height: 26px; text-align: center; font-weight: 400; }
+.bw-faq[open] summary::after { content: "\2212"; }
+.bw-faq summary:hover { color: #1A76D1; }
+.bw-faq summary:focus-visible { outline: 3px solid #ffbf47; outline-offset: -3px; border-radius: 8px; }
+.bw-faq[open] summary { border-bottom: 1px solid #dfe6ee; }
+.bw-faq-a { padding: 14px 18px 4px; }
+.bw-faq-a p, .bw-faq-a li { font-size: 16px; line-height: 1.65; }
+.bw-faq-a ul { padding-left: 20px; margin-bottom: 12px; }
+.bw-faq-a ul li { list-style: disc; margin-bottom: 4px; }
+.bw-faq-none { margin-top: 24px; font-size: 17px; }
+@media print { .bw-faq-tools { display: none; } .bw-faq .bw-faq-a { display: block; } }
